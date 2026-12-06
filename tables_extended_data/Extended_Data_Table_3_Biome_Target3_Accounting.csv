@@ -1,0 +1,18 @@
+biome_name,perim_0_5km_total_km2,in_aoa_pct,high_risk_green_illusion_km2,high_illusion_pct_of_green_in_aoa,moderate_risk_green_edge_km2,verified_positive_spillover_km2,outside_aoa_km2,mean_giri_in_aoa
+GLOBAL_TERRESTRIAL_0_5KM_TOTAL,14814679,83.9301,2234021,18.913,4678346,4899701,2380698,0.369424
+Temperate Broadleaf & Mixed Forests,3565054,96.4087,733316,21.5085,2302025,374079,128031,0.444664
+"Temperate Grasslands, Savannas & Shrublands",1397026,93.8386,597708,48.0883,630324,14906,86077,0.504769
+Temperate Conifer Forests,744052,92.6051,379415,55.6974,220279,81514,55022,0.524552
+Deserts & Xeric Shrublands,1215122,68.6643,201509,38.0318,83159,245176,380767,0.398779
+Boreal Forests/Taiga,1601577,81.5649,185337,14.3121,746501,363130,295253,0.401654
+"Mediterranean Forests, Woodlands & Scrub",766747,96.1377,132096,19.3437,411436,139356,29614,0.425604
+Unassigned / Coastal Margin,176235,77.778,3437,3.2348,54310,48504,39163,0.333015
+"Tropical & Subtropical Grasslands, Savannas & Shrublands",1491927,87.5418,912,0.0733,96740,1146052,185867,0.246846
+Tundra,466046,70.057,169,0.0568,72727,224559,139548,0.318667
+Montane Grasslands & Shrublands,265223,57.7224,88,0.0617,41786,100836,112130,0.284581
+Tropical & Subtropical Coniferous Forests,120839,58.8899,34,0.0479,3070,67836,49677,0.165788
+Tropical & Subtropical Dry Broadleaf Forests,761610,41.164,0,0.0,7,312021,448101,0.206023
+Tropical & Subtropical Moist Broadleaf Forests,2083682,82.4383,0,0.0,9426,1701841,365929,0.150444
+Flooded Grasslands & Savannas,91146,65.2141,0,0.0,6031,49727,31706,0.228366
+Mangroves,43213,67.4218,0,0.0,167,27947,14078,0.173983
+Rock and Ice,25180,21.6243,0,0.0,358,2217,19735,0.309235
