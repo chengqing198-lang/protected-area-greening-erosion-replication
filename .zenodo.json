@@ -1,0 +1,35 @@
+{
+  "title": "Satellite greening at protected-area boundaries masks community erosion: replication package",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "orcid": "0009-0005-4884-3861",
+      "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
+    }
+  ],
+  "description": "Reproducible econometric, longitudinal BACI, CAPAD same-polygon collision, global 1-km 30x30 Green-Illusion Risk Index (GIRI) ensemble scripts, Extended Data accounting tables, and 159.20 mm pure-vector figures for Satellite greening at protected-area boundaries masks community erosion.",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "protected areas",
+    "30x30 Target 3",
+    "spillover",
+    "biotic homogenization",
+    "biological invasions",
+    "remote sensing",
+    "PREDICTS",
+    "BioTIME 2.0",
+    "sPlotOpen"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24887507",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ]
+}
