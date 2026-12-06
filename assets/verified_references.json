@@ -1,0 +1,5152 @@
+[
+  {
+    "key": "Cumming2025",
+    "doi": "10.1038/s41586-025-09837-8",
+    "title": "Protected area management has significant spillover effects on vegetation",
+    "journal": "Nature",
+    "year": 2025,
+    "volume": "650",
+    "issue": "8102",
+    "pages": "642–651",
+    "authors": [
+      {
+        "full": "Graeme S. Cumming",
+        "family": "Cumming",
+        "initials": "G.S."
+      }
+    ],
+    "cited_by_count": 26
+  },
+  {
+    "key": "Metz2026",
+    "doi": "10.1038/s41586-026-10365-2",
+    "title": "Biodiversity resilience in a tropical rainforest",
+    "journal": "Nature",
+    "year": 2026,
+    "volume": "652",
+    "issue": "8112",
+    "pages": "1232–1239",
+    "authors": [
+      {
+        "full": "Timo Metz",
+        "family": "Metz",
+        "initials": "T."
+      },
+      {
+        "full": "Nina Farwig",
+        "family": "Farwig",
+        "initials": "N."
+      },
+      {
+        "full": "Carsten F. Dormann",
+        "family": "Dormann",
+        "initials": "C.F."
+      },
+      {
+        "full": "H. Martin Schaefer",
+        "family": "Schaefer",
+        "initials": "H.M."
+      },
+      {
+        "full": "Juan Ernesto Guevara‐Andino",
+        "family": "Guevara‐Andino",
+        "initials": "J.E."
+      },
+      {
+        "full": "Gunnar Brehm",
+        "family": "Brehm",
+        "initials": "G."
+      },
+      {
+        "full": "Santiago F. Burneo",
+        "family": "Burneo",
+        "initials": "S.F."
+      },
+      {
+        "full": "Anne Chao",
+        "family": "Chao",
+        "initials": "A."
+      },
+      {
+        "full": "Robin L. Chazdon",
+        "family": "Chazdon",
+        "initials": "R.L."
+      },
+      {
+        "full": "Robert K. Colwell",
+        "family": "Colwell",
+        "initials": "R.K."
+      },
+      {
+        "full": "Ugo Mendes Diniz",
+        "family": "Diniz",
+        "initials": "U.M."
+      },
+      {
+        "full": "David A. Donoso",
+        "family": "Donoso",
+        "initials": "D.A."
+      },
+      {
+        "full": "María‐José Endara",
+        "family": "Endara",
+        "initials": "M."
+      },
+      {
+        "full": "Santiago Erazo",
+        "family": "Erazo",
+        "initials": "S."
+      },
+      {
+        "full": "Sebastián Escobar",
+        "family": "Escobar",
+        "initials": "S."
+      },
+      {
+        "full": "Ana Falconí‐López",
+        "family": "Falconí‐López",
+        "initials": "A."
+      },
+      {
+        "full": "Heike Feldhaar",
+        "family": "Feldhaar",
+        "initials": "H."
+      },
+      {
+        "full": "Mishell Garcia Villamarin",
+        "family": "Villamarin",
+        "initials": "M.G."
+      },
+      {
+        "full": "Nina Grella",
+        "family": "Grella",
+        "initials": "N."
+      },
+      {
+        "full": "Katrin Heer",
+        "family": "Heer",
+        "initials": "K."
+      },
+      {
+        "full": "Michael Heethoff",
+        "family": "Heethoff",
+        "initials": "M."
+      },
+      {
+        "full": "Alexander Keller",
+        "family": "Keller",
+        "initials": "A."
+      },
+      {
+        "full": "Anna Rebello Landim",
+        "family": "Landim",
+        "initials": "A.R."
+      },
+      {
+        "full": "Sara D. Leonhardt",
+        "family": "Leonhardt",
+        "initials": "S.D."
+      },
+      {
+        "full": "Eva Tamargo Lopez",
+        "family": "Lopez",
+        "initials": "E.T."
+      },
+      {
+        "full": "Diego Marín‐Armijos",
+        "family": "Marín‐Armijos",
+        "initials": "D."
+      },
+      {
+        "full": "Jörg Müller",
+        "family": "Müller",
+        "initials": "J."
+      },
+      {
+        "full": "Karla Neira-Salamea",
+        "family": "Neira-Salamea",
+        "initials": "K."
+      },
+      {
+        "full": "Eike Lena Neuschulz",
+        "family": "Neuschulz",
+        "initials": "E.L."
+      },
+      {
+        "full": "Karen Pedersen",
+        "family": "Pedersen",
+        "initials": "K."
+      },
+      {
+        "full": "Mark‐Oliver Rödel",
+        "family": "Rödel",
+        "initials": "M."
+      },
+      {
+        "full": "Matthias Schleuning",
+        "family": "Schleuning",
+        "initials": "M."
+      },
+      {
+        "full": "Thomas Schmitt",
+        "family": "Schmitt",
+        "initials": "T."
+      },
+      {
+        "full": "Michael Staab",
+        "family": "Staab",
+        "initials": "M."
+      },
+      {
+        "full": "Arianna Tartara",
+        "family": "Tartara",
+        "initials": "A."
+      },
+      {
+        "full": "Boris A. Tinoco",
+        "family": "Tinoco",
+        "initials": "B.A."
+      },
+      {
+        "full": "Constance J. Tremlett",
+        "family": "Tremlett",
+        "initials": "C.J."
+      },
+      {
+        "full": "Marco Tschapka",
+        "family": "Tschapka",
+        "initials": "M."
+      },
+      {
+        "full": "Sybille Barbara Unsicker",
+        "family": "Unsicker",
+        "initials": "S.B."
+      },
+      {
+        "full": "Edith Villa‐Galaviz",
+        "family": "Villa‐Galaviz",
+        "initials": "E."
+      },
+      {
+        "full": "Nico Blüthgen",
+        "family": "Blüthgen",
+        "initials": "N."
+      }
+    ],
+    "cited_by_count": 41
+  },
+  {
+    "key": "Hastings2025",
+    "doi": "10.1073/pnas.2526827122",
+    "title": "Competition–colonization trade-off can explain any observed abundances and assumed competitive hierarchies",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2025,
+    "volume": "122",
+    "issue": "49",
+    "pages": "e2526827122",
+    "authors": [
+      {
+        "full": "Alan Hastings",
+        "family": "Hastings",
+        "initials": "A."
+      },
+      {
+        "full": "Kevin Shear McCann",
+        "family": "McCann",
+        "initials": "K.S."
+      },
+      {
+        "full": "Gabriel Gellner",
+        "family": "Gellner",
+        "initials": "G."
+      }
+    ],
+    "cited_by_count": 3
+  },
+  {
+    "key": "Schneider2024",
+    "doi": "10.1038/s41893-024-01410-x",
+    "title": "Effects of profit-driven cropland expansion and conservation policies",
+    "journal": "Nature Sustainability",
+    "year": 2024,
+    "volume": "7",
+    "issue": "10",
+    "pages": "1335–1347",
+    "authors": [
+      {
+        "full": "Julia M. Schneider",
+        "family": "Schneider",
+        "initials": "J.M."
+      },
+      {
+        "full": "Ruth Delzeit",
+        "family": "Delzeit",
+        "initials": "R."
+      },
+      {
+        "full": "Christian Neumann",
+        "family": "Neumann",
+        "initials": "C."
+      },
+      {
+        "full": "Tobias Heimann",
+        "family": "Heimann",
+        "initials": "T."
+      },
+      {
+        "full": "Ralf Seppelt",
+        "family": "Seppelt",
+        "initials": "R."
+      },
+      {
+        "full": "Franziska Schuenemann",
+        "family": "Schuenemann",
+        "initials": "F."
+      },
+      {
+        "full": "Mareike Söder",
+        "family": "Söder",
+        "initials": "M."
+      },
+      {
+        "full": "Wolfram Mauser",
+        "family": "Mauser",
+        "initials": "W."
+      },
+      {
+        "full": "Florian Zabel",
+        "family": "Zabel",
+        "initials": "F."
+      }
+    ],
+    "cited_by_count": 81
+  },
+  {
+    "key": "Brodie2023",
+    "doi": "10.1038/s41586-023-06410-z",
+    "title": "Landscape-scale benefits of protected areas for tropical biodiversity",
+    "journal": "Nature",
+    "year": 2023,
+    "volume": "620",
+    "issue": "7975",
+    "pages": "807–812",
+    "authors": [
+      {
+        "full": "Jedediah F. Brodie",
+        "family": "Brodie",
+        "initials": "J.F."
+      },
+      {
+        "full": "Jayasilan Mohd‐Azlan",
+        "family": "Mohd‐Azlan",
+        "initials": "J."
+      },
+      {
+        "full": "Cheng Chen",
+        "family": "Chen",
+        "initials": "C."
+      },
+      {
+        "full": "Oliver R. Wearn",
+        "family": "Wearn",
+        "initials": "O.R."
+      },
+      {
+        "full": "Mairin C. M. Deith",
+        "family": "Deith",
+        "initials": "M.C.M."
+      },
+      {
+        "full": "James Ball",
+        "family": "Ball",
+        "initials": "J."
+      },
+      {
+        "full": "Eleanor M. Slade",
+        "family": "Slade",
+        "initials": "E.M."
+      },
+      {
+        "full": "David F. R. P. Burslem",
+        "family": "Burslem",
+        "initials": "D.F.R.P."
+      },
+      {
+        "full": "Shu Woan Teoh",
+        "family": "Teoh",
+        "initials": "S.W."
+      },
+      {
+        "full": "Peter J. Williams",
+        "family": "Williams",
+        "initials": "P.J."
+      },
+      {
+        "full": "An Nguyen",
+        "family": "Nguyen",
+        "initials": "A."
+      },
+      {
+        "full": "Jonathan H. Moore",
+        "family": "Moore",
+        "initials": "J.H."
+      },
+      {
+        "full": "S. J. Goetz",
+        "family": "Goetz",
+        "initials": "S.J."
+      },
+      {
+        "full": "Patrick Burns",
+        "family": "Burns",
+        "initials": "P."
+      },
+      {
+        "full": "Patrick A. Jantz",
+        "family": "Jantz",
+        "initials": "P.A."
+      },
+      {
+        "full": "Christopher R. Hakkenberg",
+        "family": "Hakkenberg",
+        "initials": "C.R."
+      },
+      {
+        "full": "Zaneta M. Kaszta",
+        "family": "Kaszta",
+        "initials": "Z.M."
+      },
+      {
+        "full": "Sam A. Cushman",
+        "family": "Cushman",
+        "initials": "S.A."
+      },
+      {
+        "full": "David A. Coomes",
+        "family": "Coomes",
+        "initials": "D.A."
+      },
+      {
+        "full": "Olga E. Helmy",
+        "family": "Helmy",
+        "initials": "O.E."
+      },
+      {
+        "full": "Glen Reynolds",
+        "family": "Reynolds",
+        "initials": "G."
+      },
+      {
+        "full": "Jon Paul Rodríguez",
+        "family": "Rodríguez",
+        "initials": "J.P."
+      },
+      {
+        "full": "Walter Jetz",
+        "family": "Jetz",
+        "initials": "W."
+      },
+      {
+        "full": "Matthew Scott Luskin",
+        "family": "Luskin",
+        "initials": "M.S."
+      }
+    ],
+    "cited_by_count": 152
+  },
+  {
+    "key": "Wauchope2022",
+    "doi": "10.1038/s41586-022-04617-0",
+    "title": "Protected areas have a mixed impact on waterbirds, but management helps",
+    "journal": "Nature",
+    "year": 2022,
+    "volume": "605",
+    "issue": "7908",
+    "pages": "103–107",
+    "authors": [
+      {
+        "full": "Hannah S. Wauchope",
+        "family": "Wauchope",
+        "initials": "H.S."
+      },
+      {
+        "full": "Julia P. G. Jones",
+        "family": "Jones",
+        "initials": "J.P.G."
+      },
+      {
+        "full": "Jonas Geldmann",
+        "family": "Geldmann",
+        "initials": "J."
+      },
+      {
+        "full": "Benno I. Simmons",
+        "family": "Simmons",
+        "initials": "B.I."
+      },
+      {
+        "full": "Tatsuya Amano",
+        "family": "Amano",
+        "initials": "T."
+      },
+      {
+        "full": "Daniel E. Blanco",
+        "family": "Blanco",
+        "initials": "D.E."
+      },
+      {
+        "full": "Richard A. Fuller",
+        "family": "Fuller",
+        "initials": "R.A."
+      },
+      {
+        "full": "Alison Johnston",
+        "family": "Johnston",
+        "initials": "A."
+      },
+      {
+        "full": "Tom Langendoen",
+        "family": "Langendoen",
+        "initials": "T."
+      },
+      {
+        "full": "Taej Mundkur",
+        "family": "Mundkur",
+        "initials": "T."
+      },
+      {
+        "full": "Szabolcs Nagy",
+        "family": "Nagy",
+        "initials": "S."
+      },
+      {
+        "full": "William J. Sutherland",
+        "family": "Sutherland",
+        "initials": "W.J."
+      }
+    ],
+    "cited_by_count": 295
+  },
+  {
+    "key": "Wolf2021",
+    "doi": "10.1038/s41559-021-01389-0",
+    "title": "A forest loss report card for the world’s protected areas",
+    "journal": "Nature Ecology & Evolution",
+    "year": 2021,
+    "volume": "5",
+    "issue": "4",
+    "pages": "520–529",
+    "authors": [
+      {
+        "full": "Christopher Wolf",
+        "family": "Wolf",
+        "initials": "C."
+      },
+      {
+        "full": "Taal Levi",
+        "family": "Levi",
+        "initials": "T."
+      },
+      {
+        "full": "William J. Ripple",
+        "family": "Ripple",
+        "initials": "W.J."
+      },
+      {
+        "full": "Diego A. Zárrate-Charry",
+        "family": "Zárrate-Charry",
+        "initials": "D.A."
+      },
+      {
+        "full": "Matthew G. Betts",
+        "family": "Betts",
+        "initials": "M.G."
+      }
+    ],
+    "cited_by_count": 199
+  },
+  {
+    "key": "Cazalis2020",
+    "doi": "10.1038/s41467-020-18230-0",
+    "title": "Effectiveness of protected areas in conserving tropical forest birds",
+    "journal": "Nature Communications",
+    "year": 2020,
+    "volume": "11",
+    "issue": "1",
+    "pages": "4461",
+    "authors": [
+      {
+        "full": "Victor Cazalis",
+        "family": "Cazalis",
+        "initials": "V."
+      },
+      {
+        "full": "Karine Princé",
+        "family": "Princé",
+        "initials": "K."
+      },
+      {
+        "full": "Jean‐Baptiste Mihoub",
+        "family": "Mihoub",
+        "initials": "J."
+      },
+      {
+        "full": "Joseph Kelly",
+        "family": "Kelly",
+        "initials": "J."
+      },
+      {
+        "full": "Stuart H. M. Butchart",
+        "family": "Butchart",
+        "initials": "S.H.M."
+      },
+      {
+        "full": "Ana S. L. Rodrigues",
+        "family": "Rodrigues",
+        "initials": "A.S.L."
+      }
+    ],
+    "cited_by_count": 234
+  },
+  {
+    "key": "Gray2016",
+    "doi": "10.1038/ncomms12306",
+    "title": "Local biodiversity is higher inside than outside terrestrial protected areas worldwide",
+    "journal": "Nature Communications",
+    "year": 2016,
+    "volume": "7",
+    "issue": "1",
+    "pages": "12306",
+    "authors": [
+      {
+        "full": "Claudia L. Gray",
+        "family": "Gray",
+        "initials": "C.L."
+      },
+      {
+        "full": "Samantha L. L. Hill",
+        "family": "Hill",
+        "initials": "S.L.L."
+      },
+      {
+        "full": "Tim Newbold",
+        "family": "Newbold",
+        "initials": "T."
+      },
+      {
+        "full": "Lawrence N. Hudson",
+        "family": "Hudson",
+        "initials": "L.N."
+      },
+      {
+        "full": "Luca Börger",
+        "family": "Börger",
+        "initials": "L."
+      },
+      {
+        "full": "Sara Contu",
+        "family": "Contu",
+        "initials": "S."
+      },
+      {
+        "full": "Andrew J. Hoskins",
+        "family": "Hoskins",
+        "initials": "A.J."
+      },
+      {
+        "full": "Simon Ferrier",
+        "family": "Ferrier",
+        "initials": "S."
+      },
+      {
+        "full": "Andy Purvis",
+        "family": "Purvis",
+        "initials": "A."
+      },
+      {
+        "full": "Jörn P. W. Scharlemann",
+        "family": "Scharlemann",
+        "initials": "J.P.W."
+      }
+    ],
+    "cited_by_count": 1031
+  },
+  {
+    "key": "Geldmann2019",
+    "doi": "10.1073/pnas.1908221116",
+    "title": "A global-level assessment of the effectiveness of protected areas at resisting anthropogenic pressures",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2019,
+    "volume": "116",
+    "issue": "46",
+    "pages": "23209–23215",
+    "authors": [
+      {
+        "full": "Jonas Geldmann",
+        "family": "Geldmann",
+        "initials": "J."
+      },
+      {
+        "full": "Andrea Manica",
+        "family": "Manica",
+        "initials": "A."
+      },
+      {
+        "full": "Neil Burgess",
+        "family": "Burgess",
+        "initials": "N."
+      },
+      {
+        "full": "Lauren Coad",
+        "family": "Coad",
+        "initials": "L."
+      },
+      {
+        "full": "Andrew P. Balmford",
+        "family": "Balmford",
+        "initials": "A.P."
+      }
+    ],
+    "cited_by_count": 904
+  },
+  {
+    "key": "Wittemyer2008",
+    "doi": "10.1126/science.1158900",
+    "title": "Accelerated Human Population Growth at Protected Area Edges",
+    "journal": "Science",
+    "year": 2008,
+    "volume": "321",
+    "issue": "5885",
+    "pages": "123–126",
+    "authors": [
+      {
+        "full": "George Wittemyer",
+        "family": "Wittemyer",
+        "initials": "G."
+      },
+      {
+        "full": "Paul R. Elsen",
+        "family": "Elsen",
+        "initials": "P.R."
+      },
+      {
+        "full": "William T. Bean",
+        "family": "Bean",
+        "initials": "W.T."
+      },
+      {
+        "full": "A. Cole Burton",
+        "family": "Burton",
+        "initials": "A.C."
+      },
+      {
+        "full": "Justin S. Brashares",
+        "family": "Brashares",
+        "initials": "J.S."
+      }
+    ],
+    "cited_by_count": 902
+  },
+  {
+    "key": "Joppa2009",
+    "doi": "10.1371/journal.pone.0008273",
+    "title": "High and Far: Biases in the Location of Protected Areas",
+    "journal": "PLoS ONE",
+    "year": 2009,
+    "volume": "4",
+    "issue": "12",
+    "pages": "e8273",
+    "authors": [
+      {
+        "full": "Lucas Joppa",
+        "family": "Joppa",
+        "initials": "L."
+      },
+      {
+        "full": "Alexander S. P. Pfaff",
+        "family": "Pfaff",
+        "initials": "A.S.P."
+      }
+    ],
+    "cited_by_count": 1321
+  },
+  {
+    "key": "Maxwell2020",
+    "doi": "10.1038/s41586-020-2773-z",
+    "title": "Area-based conservation in the twenty-first century",
+    "journal": "Nature",
+    "year": 2020,
+    "volume": "586",
+    "issue": "7828",
+    "pages": "217–227",
+    "authors": [
+      {
+        "full": "Sean Maxwell",
+        "family": "Maxwell",
+        "initials": "S."
+      },
+      {
+        "full": "Victor Cazalis",
+        "family": "Cazalis",
+        "initials": "V."
+      },
+      {
+        "full": "Nigel Dudley",
+        "family": "Dudley",
+        "initials": "N."
+      },
+      {
+        "full": "Michael Hoffmann",
+        "family": "Hoffmann",
+        "initials": "M."
+      },
+      {
+        "full": "Ana S. L. Rodrigues",
+        "family": "Rodrigues",
+        "initials": "A.S.L."
+      },
+      {
+        "full": "Sue Stolton",
+        "family": "Stolton",
+        "initials": "S."
+      },
+      {
+        "full": "Piero Visconti",
+        "family": "Visconti",
+        "initials": "P."
+      },
+      {
+        "full": "Stephen J. Woodley",
+        "family": "Woodley",
+        "initials": "S.J."
+      },
+      {
+        "full": "Naomi Kingston",
+        "family": "Kingston",
+        "initials": "N."
+      },
+      {
+        "full": "Edward Lewis",
+        "family": "Lewis",
+        "initials": "E."
+      },
+      {
+        "full": "Martine Maron",
+        "family": "Maron",
+        "initials": "M."
+      },
+      {
+        "full": "Bernardo B. N. Strassburg",
+        "family": "Strassburg",
+        "initials": "B.B.N."
+      },
+      {
+        "full": "Amelia S. Wenger",
+        "family": "Wenger",
+        "initials": "A.S."
+      },
+      {
+        "full": "Harry D. Jonas",
+        "family": "Jonas",
+        "initials": "H.D."
+      },
+      {
+        "full": "Oscar Venter",
+        "family": "Venter",
+        "initials": "O."
+      },
+      {
+        "full": "James E. M. Watson",
+        "family": "Watson",
+        "initials": "J.E.M."
+      }
+    ],
+    "cited_by_count": 1287
+  },
+  {
+    "key": "Dinerstein2019",
+    "doi": "10.1126/sciadv.aaw2869",
+    "title": "A Global Deal For Nature: Guiding principles, milestones, and targets",
+    "journal": "Science Advances",
+    "year": 2019,
+    "volume": "5",
+    "issue": "4",
+    "pages": "eaaw2869",
+    "authors": [
+      {
+        "full": "Eric Dinerstein",
+        "family": "Dinerstein",
+        "initials": "E."
+      },
+      {
+        "full": "Carly Vynne",
+        "family": "Vynne",
+        "initials": "C."
+      },
+      {
+        "full": "Enric Sala",
+        "family": "Sala",
+        "initials": "E."
+      },
+      {
+        "full": "Anup R. Joshi",
+        "family": "Joshi",
+        "initials": "A.R."
+      },
+      {
+        "full": "S. Antony Fernando",
+        "family": "Fernando",
+        "initials": "S.A."
+      },
+      {
+        "full": "Thomas Ε. Lovejoy",
+        "family": "Lovejoy",
+        "initials": "T.Ε."
+      },
+      {
+        "full": "J. Mayorga",
+        "family": "Mayorga",
+        "initials": "J."
+      },
+      {
+        "full": "David M. Olson",
+        "family": "Olson",
+        "initials": "D.M."
+      },
+      {
+        "full": "Gregory P. Asner",
+        "family": "Asner",
+        "initials": "G.P."
+      },
+      {
+        "full": "Jonathan E. M. Baillie",
+        "family": "Baillie",
+        "initials": "J.E.M."
+      },
+      {
+        "full": "Neil Burgess",
+        "family": "Burgess",
+        "initials": "N."
+      },
+      {
+        "full": "Karl Burkart",
+        "family": "Burkart",
+        "initials": "K."
+      },
+      {
+        "full": "Reed F. Noss",
+        "family": "Noss",
+        "initials": "R.F."
+      },
+      {
+        "full": "Ya‐Ping Zhang",
+        "family": "Zhang",
+        "initials": "Y."
+      },
+      {
+        "full": "Alessandro Baccini",
+        "family": "Baccini",
+        "initials": "A."
+      },
+      {
+        "full": "Tanya Birch",
+        "family": "Birch",
+        "initials": "T."
+      },
+      {
+        "full": "Nathan R. Hahn",
+        "family": "Hahn",
+        "initials": "N.R."
+      },
+      {
+        "full": "Lucas Joppa",
+        "family": "Joppa",
+        "initials": "L."
+      },
+      {
+        "full": "Eric Wikramanayake",
+        "family": "Wikramanayake",
+        "initials": "E."
+      }
+    ],
+    "cited_by_count": 953
+  },
+  {
+    "key": "Ewers2008",
+    "doi": "10.1016/j.tree.2007.11.008",
+    "title": "Estimates of reserve effectiveness are confounded by leakage",
+    "journal": "Trends in Ecology & Evolution",
+    "year": 2008,
+    "volume": "23",
+    "issue": "3",
+    "pages": "113–116",
+    "authors": [
+      {
+        "full": "Robert M. Ewers",
+        "family": "Ewers",
+        "initials": "R.M."
+      },
+      {
+        "full": "Ana S. L. Rodrigues",
+        "family": "Rodrigues",
+        "initials": "A.S.L."
+      }
+    ],
+    "cited_by_count": 297
+  },
+  {
+    "key": "Blowes2019",
+    "doi": "10.1126/science.aaw1620",
+    "title": "The geography of biodiversity change in marine and terrestrial assemblages",
+    "journal": "Science",
+    "year": 2019,
+    "volume": "366",
+    "issue": "6463",
+    "pages": "339–345",
+    "authors": [
+      {
+        "full": "Shane A. Blowes",
+        "family": "Blowes",
+        "initials": "S.A."
+      },
+      {
+        "full": "Sarah R. Supp",
+        "family": "Supp",
+        "initials": "S.R."
+      },
+      {
+        "full": "Laura H. Antão",
+        "family": "Antão",
+        "initials": "L.H."
+      },
+      {
+        "full": "Amanda E. Bates",
+        "family": "Bates",
+        "initials": "A.E."
+      },
+      {
+        "full": "Helge Bruelheide",
+        "family": "Bruelheide",
+        "initials": "H."
+      },
+      {
+        "full": "Jonathan M. Chase",
+        "family": "Chase",
+        "initials": "J.M."
+      },
+      {
+        "full": "Faye Moyes",
+        "family": "Moyes",
+        "initials": "F."
+      },
+      {
+        "full": "Anne E. Magurran",
+        "family": "Magurran",
+        "initials": "A.E."
+      },
+      {
+        "full": "Brian J. McGill",
+        "family": "McGill",
+        "initials": "B.J."
+      },
+      {
+        "full": "Isla H. Myers‐Smith",
+        "family": "Myers‐Smith",
+        "initials": "I.H."
+      },
+      {
+        "full": "Marten Winter",
+        "family": "Winter",
+        "initials": "M."
+      },
+      {
+        "full": "Anne D. Bjorkman",
+        "family": "Bjorkman",
+        "initials": "A.D."
+      },
+      {
+        "full": "Diana E. Bowler",
+        "family": "Bowler",
+        "initials": "D.E."
+      },
+      {
+        "full": "Jarrett E. K. Byrnes",
+        "family": "Byrnes",
+        "initials": "J.E.K."
+      },
+      {
+        "full": "Andrew Gonzalez",
+        "family": "Gonzalez",
+        "initials": "A."
+      },
+      {
+        "full": "Jes Hines",
+        "family": "Hines",
+        "initials": "J."
+      },
+      {
+        "full": "Forest Isbell",
+        "family": "Isbell",
+        "initials": "F."
+      },
+      {
+        "full": "Holly P. Jones",
+        "family": "Jones",
+        "initials": "H.P."
+      },
+      {
+        "full": "Laetitia M. Navarro",
+        "family": "Navarro",
+        "initials": "L.M."
+      },
+      {
+        "full": "Patrick L. Thompson",
+        "family": "Thompson",
+        "initials": "P.L."
+      },
+      {
+        "full": "Mark Vellend",
+        "family": "Vellend",
+        "initials": "M."
+      },
+      {
+        "full": "Conor A. Waldock",
+        "family": "Waldock",
+        "initials": "C.A."
+      },
+      {
+        "full": "María Dornelas",
+        "family": "Dornelas",
+        "initials": "M."
+      }
+    ],
+    "cited_by_count": 741
+  },
+  {
+    "key": "Loiseau2021",
+    "doi": "10.1371/journal.pbio.3001195",
+    "title": "Maximizing regional biodiversity requires a mosaic of protection levels",
+    "journal": "PLoS Biology",
+    "year": 2021,
+    "volume": "19",
+    "issue": "5",
+    "pages": "e3001195",
+    "authors": [
+      {
+        "full": "Nicolas Loiseau",
+        "family": "Loiseau",
+        "initials": "N."
+      },
+      {
+        "full": "Wilfried Thuiller",
+        "family": "Thuiller",
+        "initials": "W."
+      },
+      {
+        "full": "Rick D. Stuart‐Smith",
+        "family": "Stuart‐Smith",
+        "initials": "R.D."
+      },
+      {
+        "full": "Vincent Devictor",
+        "family": "Devictor",
+        "initials": "V."
+      },
+      {
+        "full": "Graham J. Edgar",
+        "family": "Edgar",
+        "initials": "G.J."
+      },
+      {
+        "full": "Laure Velez",
+        "family": "Velez",
+        "initials": "L."
+      },
+      {
+        "full": "Joshua E. Cinner",
+        "family": "Cinner",
+        "initials": "J.E."
+      },
+      {
+        "full": "Nicholas A. J. Graham",
+        "family": "Graham",
+        "initials": "N.A.J."
+      },
+      {
+        "full": "Julien Renaud",
+        "family": "Renaud",
+        "initials": "J."
+      },
+      {
+        "full": "Andrew S. Hoey",
+        "family": "Hoey",
+        "initials": "A.S."
+      },
+      {
+        "full": "Stéphanie Manel",
+        "family": "Manel",
+        "initials": "S."
+      },
+      {
+        "full": "David Mouillot",
+        "family": "Mouillot",
+        "initials": "D."
+      }
+    ],
+    "cited_by_count": 46
+  },
+  {
+    "key": "Newbold2015",
+    "doi": "10.1038/nature14324",
+    "title": "Global effects of land use on local terrestrial biodiversity",
+    "journal": "Nature",
+    "year": 2015,
+    "volume": "520",
+    "issue": "7545",
+    "pages": "45–50",
+    "authors": [
+      {
+        "full": "Tim Newbold",
+        "family": "Newbold",
+        "initials": "T."
+      },
+      {
+        "full": "Lawrence N. Hudson",
+        "family": "Hudson",
+        "initials": "L.N."
+      },
+      {
+        "full": "Samantha L. L. Hill",
+        "family": "Hill",
+        "initials": "S.L.L."
+      },
+      {
+        "full": "Sara Contu",
+        "family": "Contu",
+        "initials": "S."
+      },
+      {
+        "full": "Igor Lysenko",
+        "family": "Lysenko",
+        "initials": "I."
+      },
+      {
+        "full": "Rebecca A. Senior",
+        "family": "Senior",
+        "initials": "R.A."
+      },
+      {
+        "full": "Luca Börger",
+        "family": "Börger",
+        "initials": "L."
+      },
+      {
+        "full": "Dominic J. Bennett",
+        "family": "Bennett",
+        "initials": "D.J."
+      },
+      {
+        "full": "Argyrios Choimes",
+        "family": "Choimes",
+        "initials": "A."
+      },
+      {
+        "full": "Ben Collen",
+        "family": "Collen",
+        "initials": "B."
+      },
+      {
+        "full": "Julie Day",
+        "family": "Day",
+        "initials": "J."
+      },
+      {
+        "full": "Adriana De Palma",
+        "family": "Palma",
+        "initials": "A.D."
+      },
+      {
+        "full": "Sandra M. Díaz",
+        "family": "Díaz",
+        "initials": "S.M."
+      },
+      {
+        "full": "Susy Echeverría-Londoño",
+        "family": "Echeverría-Londoño",
+        "initials": "S."
+      },
+      {
+        "full": "Melanie J. Edgar",
+        "family": "Edgar",
+        "initials": "M.J."
+      },
+      {
+        "full": "Anat Feldman",
+        "family": "Feldman",
+        "initials": "A."
+      },
+      {
+        "full": "Morgan Garon",
+        "family": "Garon",
+        "initials": "M."
+      },
+      {
+        "full": "Michelle L. K. Harrison",
+        "family": "Harrison",
+        "initials": "M.L.K."
+      },
+      {
+        "full": "Tamera I Alhusseini",
+        "family": "Alhusseini",
+        "initials": "T.I."
+      },
+      {
+        "full": "Daniel J. Ingram",
+        "family": "Ingram",
+        "initials": "D.J."
+      },
+      {
+        "full": "Yuval Itescu",
+        "family": "Itescu",
+        "initials": "Y."
+      },
+      {
+        "full": "Jens Kattge",
+        "family": "Kattge",
+        "initials": "J."
+      },
+      {
+        "full": "Victoria A. Kemp",
+        "family": "Kemp",
+        "initials": "V.A."
+      },
+      {
+        "full": "Lucinda Kirkpatrick",
+        "family": "Kirkpatrick",
+        "initials": "L."
+      },
+      {
+        "full": "Michael Kleyer",
+        "family": "Kleyer",
+        "initials": "M."
+      },
+      {
+        "full": "David Laginha Pinto Correia",
+        "family": "Correia",
+        "initials": "D.L.P."
+      },
+      {
+        "full": "Callum D. Martin",
+        "family": "Martin",
+        "initials": "C.D."
+      },
+      {
+        "full": "Shai Meiri",
+        "family": "Meiri",
+        "initials": "S."
+      },
+      {
+        "full": "Maria Novosolov",
+        "family": "Novosolov",
+        "initials": "M."
+      },
+      {
+        "full": "Yuan Pan",
+        "family": "Pan",
+        "initials": "Y."
+      },
+      {
+        "full": "Helen R. P. Phillips",
+        "family": "Phillips",
+        "initials": "H.R.P."
+      },
+      {
+        "full": "Drew W. Purves",
+        "family": "Purves",
+        "initials": "D.W."
+      },
+      {
+        "full": "Alexandra Robinson",
+        "family": "Robinson",
+        "initials": "A."
+      },
+      {
+        "full": "Jake Simpson",
+        "family": "Simpson",
+        "initials": "J."
+      },
+      {
+        "full": "Sean L. Tuck",
+        "family": "Tuck",
+        "initials": "S.L."
+      },
+      {
+        "full": "Evan R. Weiher",
+        "family": "Weiher",
+        "initials": "E.R."
+      },
+      {
+        "full": "Hannah J. White",
+        "family": "White",
+        "initials": "H.J."
+      },
+      {
+        "full": "Robert M. Ewers",
+        "family": "Ewers",
+        "initials": "R.M."
+      },
+      {
+        "full": "Georgina M. Mace",
+        "family": "Mace",
+        "initials": "G.M."
+      },
+      {
+        "full": "Jörn P. W. Scharlemann",
+        "family": "Scharlemann",
+        "initials": "J.P.W."
+      },
+      {
+        "full": "Andy Purvis",
+        "family": "Purvis",
+        "initials": "A."
+      }
+    ],
+    "cited_by_count": 5319
+  },
+  {
+    "key": "Newbold2018PLOS",
+    "doi": "10.1371/journal.pbio.2006841",
+    "title": "Widespread winners and narrow-ranged losers: Land use homogenizes biodiversity in local assemblages worldwide",
+    "journal": "PLoS Biology",
+    "year": 2018,
+    "volume": "16",
+    "issue": "12",
+    "pages": "e2006841",
+    "authors": [
+      {
+        "full": "Tim Newbold",
+        "family": "Newbold",
+        "initials": "T."
+      },
+      {
+        "full": "Lawrence N. Hudson",
+        "family": "Hudson",
+        "initials": "L.N."
+      },
+      {
+        "full": "Sara Contu",
+        "family": "Contu",
+        "initials": "S."
+      },
+      {
+        "full": "Samantha L. L. Hill",
+        "family": "Hill",
+        "initials": "S.L.L."
+      },
+      {
+        "full": "Jan Beck",
+        "family": "Beck",
+        "initials": "J."
+      },
+      {
+        "full": "Yunhui Liu",
+        "family": "Liu",
+        "initials": "Y."
+      },
+      {
+        "full": "Carsten Meyer",
+        "family": "Meyer",
+        "initials": "C."
+      },
+      {
+        "full": "Helen R. P. Phillips",
+        "family": "Phillips",
+        "initials": "H.R.P."
+      },
+      {
+        "full": "Jörn P. W. Scharlemann",
+        "family": "Scharlemann",
+        "initials": "J.P.W."
+      },
+      {
+        "full": "Andy Purvis",
+        "family": "Purvis",
+        "initials": "A."
+      }
+    ],
+    "cited_by_count": 336
+  },
+  {
+    "key": "Newbold2018ProcB",
+    "doi": "10.1098/rspb.2018.0792",
+    "title": "Future effects of climate and land-use change on terrestrial vertebrate community diversity under different scenarios",
+    "journal": "Proceedings of the Royal Society B Biological Sciences",
+    "year": 2018,
+    "volume": "285",
+    "issue": "1881",
+    "pages": "20180792",
+    "authors": [
+      {
+        "full": "Tim Newbold",
+        "family": "Newbold",
+        "initials": "T."
+      }
+    ],
+    "cited_by_count": 572
+  },
+  {
+    "key": "Dornelas2014",
+    "doi": "10.1126/science.1248484",
+    "title": "Assemblage Time Series Reveal Biodiversity Change but Not Systematic Loss",
+    "journal": "Science",
+    "year": 2014,
+    "volume": "344",
+    "issue": "6181",
+    "pages": "296–299",
+    "authors": [
+      {
+        "full": "María Dornelas",
+        "family": "Dornelas",
+        "initials": "M."
+      },
+      {
+        "full": "Nicholas J. Gotelli",
+        "family": "Gotelli",
+        "initials": "N.J."
+      },
+      {
+        "full": "Brian J. McGill",
+        "family": "McGill",
+        "initials": "B.J."
+      },
+      {
+        "full": "Hideyasu Shimadzu",
+        "family": "Shimadzu",
+        "initials": "H."
+      },
+      {
+        "full": "Faye Moyes",
+        "family": "Moyes",
+        "initials": "F."
+      },
+      {
+        "full": "Caya Sievers",
+        "family": "Sievers",
+        "initials": "C."
+      },
+      {
+        "full": "Anne E. Magurran",
+        "family": "Magurran",
+        "initials": "A.E."
+      }
+    ],
+    "cited_by_count": 1647
+  },
+  {
+    "key": "Dornelas2025BioTIME2",
+    "doi": "10.1111/geb.70003",
+    "title": "BioTIME 2.0: Expanding and Improving a Database of Biodiversity Time Series",
+    "journal": "Global Ecology and Biogeography",
+    "year": 2025,
+    "volume": "34",
+    "issue": "5",
+    "pages": "e70003",
+    "authors": [
+      {
+        "full": "María Dornelas",
+        "family": "Dornelas",
+        "initials": "M."
+      },
+      {
+        "full": "Laura H. Antão",
+        "family": "Antão",
+        "initials": "L.H."
+      },
+      {
+        "full": "Amanda E. Bates",
+        "family": "Bates",
+        "initials": "A.E."
+      },
+      {
+        "full": "Viviana Brambilla",
+        "family": "Brambilla",
+        "initials": "V."
+      },
+      {
+        "full": "Jonathan M. Chase",
+        "family": "Chase",
+        "initials": "J.M."
+      },
+      {
+        "full": "Cher F. Y. Chow",
+        "family": "Chow",
+        "initials": "C.F.Y."
+      },
+      {
+        "full": "Ada Fontrodona‐Eslava",
+        "family": "Fontrodona‐Eslava",
+        "initials": "A."
+      },
+      {
+        "full": "Anne E. Magurran",
+        "family": "Magurran",
+        "initials": "A.E."
+      },
+      {
+        "full": "Inês Santos Martins",
+        "family": "Martins",
+        "initials": "I.S."
+      },
+      {
+        "full": "Faye Moyes",
+        "family": "Moyes",
+        "initials": "F."
+      },
+      {
+        "full": "Alban Sagouis",
+        "family": "Sagouis",
+        "initials": "A."
+      },
+      {
+        "full": "Samuel Adu‐Acheampong",
+        "family": "Adu‐Acheampong",
+        "initials": "S."
+      },
+      {
+        "full": "Daniel Acquah‐Lamptey",
+        "family": "Acquah‐Lamptey",
+        "initials": "D."
+      },
+      {
+        "full": "Dušan Adam",
+        "family": "Adam",
+        "initials": "D."
+      },
+      {
+        "full": "Penelope A. Ajani",
+        "family": "Ajani",
+        "initials": "P.A."
+      },
+      {
+        "full": "Aitor Albaina",
+        "family": "Albaina",
+        "initials": "A."
+      },
+      {
+        "full": "Pablo Almaraz",
+        "family": "Almaraz",
+        "initials": "P."
+      },
+      {
+        "full": "Jeong‐Seop An",
+        "family": "An",
+        "initials": "J."
+      },
+      {
+        "full": "Roger Sigismund Anderson",
+        "family": "Anderson",
+        "initials": "R.S."
+      },
+      {
+        "full": "Madelaine Anderson",
+        "family": "Anderson",
+        "initials": "M."
+      },
+      {
+        "full": "Alexsander Zamorano Antunes",
+        "family": "Antunes",
+        "initials": "A.Z."
+      },
+      {
+        "full": "Iván Arismendi",
+        "family": "Arismendi",
+        "initials": "I."
+      },
+      {
+        "full": "Linda Armbrecht",
+        "family": "Armbrecht",
+        "initials": "L."
+      },
+      {
+        "full": "Pedro Aros‐Mardones",
+        "family": "Aros‐Mardones",
+        "initials": "P."
+      },
+      {
+        "full": "Kalpuzha Ashtamoorthy Sreejith",
+        "family": "Sreejith",
+        "initials": "K.A."
+      },
+      {
+        "full": "Narayanan Ayyappan",
+        "family": "Ayyappan",
+        "initials": "N."
+      },
+      {
+        "full": "Gal Badihi",
+        "family": "Badihi",
+        "initials": "G."
+      },
+      {
+        "full": "Joseph J. Bailey",
+        "family": "Bailey",
+        "initials": "J.J."
+      },
+      {
+        "full": "Andrew H. Baird",
+        "family": "Baird",
+        "initials": "A.H."
+      },
+      {
+        "full": "Mark Edward Baird",
+        "family": "Baird",
+        "initials": "M.E."
+      },
+      {
+        "full": "Vadakkethil Balakrishnan Sreekumar",
+        "family": "Sreekumar",
+        "initials": "V.B."
+      },
+      {
+        "full": "José António Lemos Barão-Nóbrega",
+        "family": "Barão-Nóbrega",
+        "initials": "J.A.L."
+      },
+      {
+        "full": "Adi Barash",
+        "family": "Barash",
+        "initials": "A."
+      },
+      {
+        "full": "Miguel Barbosa",
+        "family": "Barbosa",
+        "initials": "M."
+      },
+      {
+        "full": "Jos Barlow",
+        "family": "Barlow",
+        "initials": "J."
+      },
+      {
+        "full": "Claus Bässler",
+        "family": "Bässler",
+        "initials": "C."
+      },
+      {
+        "full": "Matthieu Beaumont",
+        "family": "Beaumont",
+        "initials": "M."
+      },
+      {
+        "full": "Natalie Beenaerts",
+        "family": "Beenaerts",
+        "initials": "N."
+      },
+      {
+        "full": "Tiago Octavio Begot",
+        "family": "Begot",
+        "initials": "T.O."
+      },
+      {
+        "full": "Wallace Beiroz",
+        "family": "Beiroz",
+        "initials": "W."
+      },
+      {
+        "full": "Ricardo Beldade",
+        "family": "Beldade",
+        "initials": "R."
+      },
+      {
+        "full": "David M. Bell",
+        "family": "Bell",
+        "initials": "D.M."
+      },
+      {
+        "full": "Alecia Bellgrove",
+        "family": "Bellgrove",
+        "initials": "A."
+      },
+      {
+        "full": "Jonathan Belmaker",
+        "family": "Belmaker",
+        "initials": "J."
+      },
+      {
+        "full": "Lisandro Benedetti‐Cecchi",
+        "family": "Benedetti‐Cecchi",
+        "initials": "L."
+      },
+      {
+        "full": "Cassandra E. Benkwitt",
+        "family": "Benkwitt",
+        "initials": "C.E."
+      },
+      {
+        "full": "Pamela Medina‐van Berkum",
+        "family": "Berkum",
+        "initials": "P.M."
+      },
+      {
+        "full": "Brandon T. Bestelmeyer",
+        "family": "Bestelmeyer",
+        "initials": "B.T."
+      },
+      {
+        "full": "Matthew G. Betts",
+        "family": "Betts",
+        "initials": "M.G."
+      },
+      {
+        "full": "Maxwell Kelvin Billah",
+        "family": "Billah",
+        "initials": "M.K."
+      },
+      {
+        "full": "Anne D. Bjorkman",
+        "family": "Bjorkman",
+        "initials": "A.D."
+      },
+      {
+        "full": "Magdalena Błażewicz",
+        "family": "Błażewicz",
+        "initials": "M."
+      },
+      {
+        "full": "Christopher P. Bloch",
+        "family": "Bloch",
+        "initials": "C.P."
+      },
+      {
+        "full": "Shane A. Blowes",
+        "family": "Blowes",
+        "initials": "S.A."
+      },
+      {
+        "full": "Antonio Bode",
+        "family": "Bode",
+        "initials": "A."
+      },
+      {
+        "full": "Juliano A. Bogoni",
+        "family": "Bogoni",
+        "initials": "J.A."
+      },
+      {
+        "full": "Thomas Bolger",
+        "family": "Bolger",
+        "initials": "T."
+      },
+      {
+        "full": "Timothy C. Bonebrake",
+        "family": "Bonebrake",
+        "initials": "T.C."
+      },
+      {
+        "full": "Erik Bonsdorff",
+        "family": "Bonsdorff",
+        "initials": "E."
+      },
+      {
+        "full": "Roberta Bottarin",
+        "family": "Bottarin",
+        "initials": "R."
+      },
+      {
+        "full": "Luke N. Brokensha",
+        "family": "Brokensha",
+        "initials": "L.N."
+      },
+      {
+        "full": "Rob W. Brooker",
+        "family": "Brooker",
+        "initials": "R.W."
+      },
+      {
+        "full": "Andrew J. Brooks",
+        "family": "Brooks",
+        "initials": "A.J."
+      },
+      {
+        "full": "Helge Bruelheide",
+        "family": "Bruelheide",
+        "initials": "H."
+      },
+      {
+        "full": "Thiago Almeida Bueno",
+        "family": "Bueno",
+        "initials": "T.A."
+      },
+      {
+        "full": "Claire Laguionie‐Marchais",
+        "family": "Laguionie‐Marchais",
+        "initials": "C."
+      },
+      {
+        "full": "Mariana Lopes Campagnoli",
+        "family": "Campagnoli",
+        "initials": "M.L."
+      },
+      {
+        "full": "James Cant",
+        "family": "Cant",
+        "initials": "J."
+      },
+      {
+        "full": "Érica Pellegrini Caramaschi",
+        "family": "Caramaschi",
+        "initials": "É.P."
+      },
+      {
+        "full": "Alexandre Caron",
+        "family": "Caron",
+        "initials": "A."
+      },
+      {
+        "full": "Tadhg Carroll",
+        "family": "Carroll",
+        "initials": "T."
+      },
+      {
+        "full": "Tancredi Caruso",
+        "family": "Caruso",
+        "initials": "T."
+      },
+      {
+        "full": "Juan D. Carvajal‐Quintero",
+        "family": "Carvajal‐Quintero",
+        "initials": "J.D."
+      },
+      {
+        "full": "Giuseppe Castaldelli",
+        "family": "Castaldelli",
+        "initials": "G."
+      },
+      {
+        "full": "Edward Castañeda‐Moya",
+        "family": "Castañeda‐Moya",
+        "initials": "E."
+      },
+      {
+        "full": "Pedro Volkmer de Castilho",
+        "family": "Castilho",
+        "initials": "P.V.D."
+      },
+      {
+        "full": "Sônia Zanini Cechin",
+        "family": "Cechin",
+        "initials": "S.Z."
+      },
+      {
+        "full": "Shahar Chaikin",
+        "family": "Chaikin",
+        "initials": "S."
+      },
+      {
+        "full": "U. M. Chandrashekara",
+        "family": "Chandrashekara",
+        "initials": "U.M."
+      },
+      {
+        "full": "Tory J. Chase",
+        "family": "Chase",
+        "initials": "T.J."
+      },
+      {
+        "full": "Chaolun Allen Chen",
+        "family": "Chen",
+        "initials": "C.A."
+      },
+      {
+        "full": "Jorge José Cherem",
+        "family": "Cherem",
+        "initials": "J.J."
+      },
+      {
+        "full": "Sei‐Woong Choi",
+        "family": "Choi",
+        "initials": "S."
+      },
+      {
+        "full": "Erica M. Christensen",
+        "family": "Christensen",
+        "initials": "E.M."
+      },
+      {
+        "full": "Alexander V. Christianini",
+        "family": "Christianini",
+        "initials": "A.V."
+      },
+      {
+        "full": "Jackson W. F. Chu",
+        "family": "Chu",
+        "initials": "J.W.F."
+      },
+      {
+        "full": "Peter Coad",
+        "family": "Coad",
+        "initials": "P."
+      },
+      {
+        "full": "Carl Van Colen",
+        "family": "Colen",
+        "initials": "C.V."
+      },
+      {
+        "full": "Lise Comte",
+        "family": "Comte",
+        "initials": "L."
+      },
+      {
+        "full": "Elisabeth J. Cooper",
+        "family": "Cooper",
+        "initials": "E.J."
+      },
+      {
+        "full": "J. H. C. Cornelissen",
+        "family": "Cornelissen",
+        "initials": "J.H.C."
+      },
+      {
+        "full": "Eddy COSSON",
+        "family": "COSSON",
+        "initials": "E."
+      },
+      {
+        "full": "Unai Cotano",
+        "family": "Cotano",
+        "initials": "U."
+      },
+      {
+        "full": "Luc Crèvecoeur",
+        "family": "Crèvecoeur",
+        "initials": "L."
+      },
+      {
+        "full": "Shannan Kyle Crow",
+        "family": "Crow",
+        "initials": "S.K."
+      },
+      {
+        "full": "Graeme S. Cumming",
+        "family": "Cumming",
+        "initials": "G.S."
+      },
+      {
+        "full": "Vanessa S. Daga",
+        "family": "Daga",
+        "initials": "V.S."
+      },
+      {
+        "full": "Gabriella Damasceno",
+        "family": "Damasceno",
+        "initials": "G."
+      },
+      {
+        "full": "Gergana N. Daskalova",
+        "family": "Daskalova",
+        "initials": "G.N."
+      },
+      {
+        "full": "Claire H. Davies",
+        "family": "Davies",
+        "initials": "C.H."
+      }
+    ],
+    "cited_by_count": 46
+  },
+  {
+    "key": "McKinney1999",
+    "doi": "10.1016/s0169-5347(99)01679-1",
+    "title": "Biotic homogenization: a few winners replacing many losers in the next mass extinction",
+    "journal": "Trends in Ecology & Evolution",
+    "year": 1999,
+    "volume": "14",
+    "issue": "11",
+    "pages": "450–453",
+    "authors": [
+      {
+        "full": "Michael L. McKinney",
+        "family": "McKinney",
+        "initials": "M.L."
+      },
+      {
+        "full": "Julie L. Lockwood",
+        "family": "Lockwood",
+        "initials": "J.L."
+      }
+    ],
+    "cited_by_count": 3173
+  },
+  {
+    "key": "Olden2004",
+    "doi": "10.1016/j.tree.2003.09.010",
+    "title": "Ecological and evolutionary consequences of biotic homogenization",
+    "journal": "Trends in Ecology & Evolution",
+    "year": 2003,
+    "volume": "19",
+    "issue": "1",
+    "pages": "18–24",
+    "authors": [
+      {
+        "full": "Julian D. Olden",
+        "family": "Olden",
+        "initials": "J.D."
+      },
+      {
+        "full": "N. LeRoy Poff",
+        "family": "Poff",
+        "initials": "N.L."
+      },
+      {
+        "full": "Marlis R. Douglas",
+        "family": "Douglas",
+        "initials": "M.R."
+      },
+      {
+        "full": "Michael Edward Douglas",
+        "family": "Douglas",
+        "initials": "M.E."
+      },
+      {
+        "full": "Kurt D. Fausch",
+        "family": "Fausch",
+        "initials": "K.D."
+      }
+    ],
+    "cited_by_count": 1916
+  },
+  {
+    "key": "Baselga2010",
+    "doi": "10.1111/j.1466-8238.2009.00490.x",
+    "title": "Partitioning the turnover and nestedness components of beta diversity",
+    "journal": "Global Ecology and Biogeography",
+    "year": 2009,
+    "volume": "19",
+    "issue": "1",
+    "pages": "134–143",
+    "authors": [
+      {
+        "full": "Andrés Baselga",
+        "family": "Baselga",
+        "initials": "A."
+      }
+    ],
+    "cited_by_count": 4814
+  },
+  {
+    "key": "vanKleunen2019",
+    "doi": "10.1002/ecy.2542",
+    "title": "The Global Naturalized Alien Flora (GloNAF) database",
+    "journal": "Ecology",
+    "year": 2018,
+    "volume": "100",
+    "issue": "1",
+    "pages": "e02542",
+    "authors": [
+      {
+        "full": "Mark van Kleunen",
+        "family": "Kleunen",
+        "initials": "M.V."
+      },
+      {
+        "full": "Petr Pyšek",
+        "family": "Pyšek",
+        "initials": "P."
+      },
+      {
+        "full": "Wayne Dawson",
+        "family": "Dawson",
+        "initials": "W."
+      },
+      {
+        "full": "Franz Essl",
+        "family": "Essl",
+        "initials": "F."
+      },
+      {
+        "full": "Holger Kreft",
+        "family": "Kreft",
+        "initials": "H."
+      },
+      {
+        "full": "Jan Pergl",
+        "family": "Pergl",
+        "initials": "J."
+      },
+      {
+        "full": "Patrick Weigelt",
+        "family": "Weigelt",
+        "initials": "P."
+      },
+      {
+        "full": "Anke Stein",
+        "family": "Stein",
+        "initials": "A."
+      },
+      {
+        "full": "Stefan Dullinger",
+        "family": "Dullinger",
+        "initials": "S."
+      },
+      {
+        "full": "Christian König",
+        "family": "König",
+        "initials": "C."
+      },
+      {
+        "full": "Bernd Lenzner",
+        "family": "Lenzner",
+        "initials": "B."
+      },
+      {
+        "full": "Noëlie Maurel",
+        "family": "Maurel",
+        "initials": "N."
+      },
+      {
+        "full": "Dietmar Moser",
+        "family": "Moser",
+        "initials": "D."
+      },
+      {
+        "full": "Hanno Seebens",
+        "family": "Seebens",
+        "initials": "H."
+      },
+      {
+        "full": "John Kartesz",
+        "family": "Kartesz",
+        "initials": "J."
+      },
+      {
+        "full": "Misako Nishino",
+        "family": "Nishino",
+        "initials": "M."
+      },
+      {
+        "full": "Alla S. Aleksanyan",
+        "family": "Aleksanyan",
+        "initials": "A.S."
+      },
+      {
+        "full": "Michael Ansong",
+        "family": "Ansong",
+        "initials": "M."
+      },
+      {
+        "full": "Lyubov A. Antonova",
+        "family": "Antonova",
+        "initials": "L.A."
+      },
+      {
+        "full": "Julie F. Barcelona",
+        "family": "Barcelona",
+        "initials": "J.F."
+      },
+      {
+        "full": "Siegmar W. Breckle",
+        "family": "Breckle",
+        "initials": "S.W."
+      },
+      {
+        "full": "Giuseppe Brundu",
+        "family": "Brundu",
+        "initials": "G."
+      },
+      {
+        "full": "Francisco Cabezas",
+        "family": "Cabezas",
+        "initials": "F."
+      },
+      {
+        "full": "Dairón Cárdenas",
+        "family": "Cárdenas",
+        "initials": "D."
+      },
+      {
+        "full": "Juliana Cárdenas‐Toro",
+        "family": "Cárdenas‐Toro",
+        "initials": "J."
+      },
+      {
+        "full": "Nicolás Castaño",
+        "family": "Castaño",
+        "initials": "N."
+      },
+      {
+        "full": "Eduardo Chacón‐Madrigal",
+        "family": "Chacón‐Madrigal",
+        "initials": "E."
+      },
+      {
+        "full": "Cyrille Chatelain",
+        "family": "Chatelain",
+        "initials": "C."
+      },
+      {
+        "full": "Barry John Conn",
+        "family": "Conn",
+        "initials": "B.J."
+      },
+      {
+        "full": "Michele S. Dechoum",
+        "family": "Dechoum",
+        "initials": "M.S."
+      },
+      {
+        "full": "Jean‐Marc Dufour‐Dror",
+        "family": "Dufour‐Dror",
+        "initials": "J."
+      },
+      {
+        "full": "Эбель Александр Леонович",
+        "family": "Леонович",
+        "initials": "Э.А."
+      },
+      {
+        "full": "Estrela Figueiredo",
+        "family": "Figueiredo",
+        "initials": "E."
+      },
+      {
+        "full": "Ori Fragman‐Sapir",
+        "family": "Fragman‐Sapir",
+        "initials": "O."
+      },
+      {
+        "full": "Nicol Fuentes",
+        "family": "Fuentes",
+        "initials": "N."
+      },
+      {
+        "full": "Quentin Groom",
+        "family": "Groom",
+        "initials": "Q."
+      },
+      {
+        "full": "Lesley Henderson",
+        "family": "Henderson",
+        "initials": "L."
+      },
+      {
+        "full": "Inderjit Inderjit",
+        "family": "Inderjit",
+        "initials": "I."
+      },
+      {
+        "full": "Nejc Jogan",
+        "family": "Jogan",
+        "initials": "N."
+      },
+      {
+        "full": "Pavel V. Krestov",
+        "family": "Krestov",
+        "initials": "P.V."
+      },
+      {
+        "full": "Andrey N. Kupriyanov",
+        "family": "Kupriyanov",
+        "initials": "A.N."
+      },
+      {
+        "full": "Silvana Masciadri",
+        "family": "Masciadri",
+        "initials": "S."
+      },
+      {
+        "full": "Jan C. Meerman",
+        "family": "Meerman",
+        "initials": "J.C."
+      },
+      {
+        "full": "О. В. Морозова",
+        "family": "Морозова",
+        "initials": "О.В."
+      },
+      {
+        "full": "Daniel Lee Nickrent",
+        "family": "Nickrent",
+        "initials": "D.L."
+      },
+      {
+        "full": "Arkadiusz S. Nowak",
+        "family": "Nowak",
+        "initials": "A.S."
+      },
+      {
+        "full": "Annette Patzelt",
+        "family": "Patzelt",
+        "initials": "A."
+      },
+      {
+        "full": "Pieter B. Pelser",
+        "family": "Pelser",
+        "initials": "P.B."
+      },
+      {
+        "full": "Wensheng Shu",
+        "family": "Shu",
+        "initials": "W."
+      },
+      {
+        "full": "Jacob Thomas",
+        "family": "Thomas",
+        "initials": "J."
+      },
+      {
+        "full": "Ahmet Uludağ",
+        "family": "Uludağ",
+        "initials": "A."
+      },
+      {
+        "full": "Mauricio Velayos",
+        "family": "Velayos",
+        "initials": "M."
+      },
+      {
+        "full": "Alla Verkhosina",
+        "family": "Verkhosina",
+        "initials": "A."
+      },
+      {
+        "full": "José Luís Villaseñor",
+        "family": "Villaseñor",
+        "initials": "J.L."
+      },
+      {
+        "full": "Ewald Weber",
+        "family": "Weber",
+        "initials": "E."
+      },
+      {
+        "full": "Jan J. Wieringa",
+        "family": "Wieringa",
+        "initials": "J.J."
+      },
+      {
+        "full": "Ayşe Yazlık",
+        "family": "Yazlık",
+        "initials": "A."
+      },
+      {
+        "full": "Abida Zeddam",
+        "family": "Zeddam",
+        "initials": "A."
+      },
+      {
+        "full": "Elena Yu. Zykova",
+        "family": "Zykova",
+        "initials": "E.Y."
+      },
+      {
+        "full": "Marten Winter",
+        "family": "Winter",
+        "initials": "M."
+      }
+    ],
+    "cited_by_count": 347
+  },
+  {
+    "key": "Pagad2018",
+    "doi": "10.1038/sdata.2017.202",
+    "title": "Introducing the Global Register of Introduced and Invasive Species",
+    "journal": "Scientific Data",
+    "year": 2018,
+    "volume": "5",
+    "issue": "1",
+    "pages": "170202",
+    "authors": [
+      {
+        "full": "Shyama N. Pagad",
+        "family": "Pagad",
+        "initials": "S.N."
+      },
+      {
+        "full": "Piero Genovesi",
+        "family": "Genovesi",
+        "initials": "P."
+      },
+      {
+        "full": "Lucilla Carnevali",
+        "family": "Carnevali",
+        "initials": "L."
+      },
+      {
+        "full": "Dmitry Schigel",
+        "family": "Schigel",
+        "initials": "D."
+      },
+      {
+        "full": "Mélodie A. McGeoch",
+        "family": "McGeoch",
+        "initials": "M.A."
+      }
+    ],
+    "cited_by_count": 258
+  },
+  {
+    "key": "Carneiro2024",
+    "doi": "10.1016/j.scitotenv.2024.174823",
+    "title": "Biological invasions negatively impact global protected areas",
+    "journal": "The Science of The Total Environment",
+    "year": 2024,
+    "volume": "948",
+    "issue": "",
+    "pages": "174823",
+    "authors": [
+      {
+        "full": "Laís Carneiro",
+        "family": "Carneiro",
+        "initials": "L."
+      },
+      {
+        "full": "Natali Oliva Roman Miiller",
+        "family": "Miiller",
+        "initials": "N.O.R."
+      },
+      {
+        "full": "Ross N. Cuthbert",
+        "family": "Cuthbert",
+        "initials": "R.N."
+      },
+      {
+        "full": "Jean Ricardo Simões Vitule",
+        "family": "Vitule",
+        "initials": "J.R.S."
+      }
+    ],
+    "cited_by_count": 49
+  },
+  {
+    "key": "Diaz2016",
+    "doi": "10.1038/nature16489",
+    "title": "The global spectrum of plant form and function",
+    "journal": "Nature",
+    "year": 2015,
+    "volume": "529",
+    "issue": "7585",
+    "pages": "167–171",
+    "authors": [
+      {
+        "full": "Sandra Díaz",
+        "family": "Díaz",
+        "initials": "S."
+      },
+      {
+        "full": "Jens Kattge",
+        "family": "Kattge",
+        "initials": "J."
+      },
+      {
+        "full": "J. H. C. Cornelissen",
+        "family": "Cornelissen",
+        "initials": "J.H.C."
+      },
+      {
+        "full": "Ian J. Wright",
+        "family": "Wright",
+        "initials": "I.J."
+      },
+      {
+        "full": "Sandra Lavorel",
+        "family": "Lavorel",
+        "initials": "S."
+      },
+      {
+        "full": "Stéphane Dray",
+        "family": "Dray",
+        "initials": "S."
+      },
+      {
+        "full": "Björn Reu",
+        "family": "Reu",
+        "initials": "B."
+      },
+      {
+        "full": "Michael Kleyer",
+        "family": "Kleyer",
+        "initials": "M."
+      },
+      {
+        "full": "Christian Wirth",
+        "family": "Wirth",
+        "initials": "C."
+      },
+      {
+        "full": "Iain Colin Prentice",
+        "family": "Prentice",
+        "initials": "I.C."
+      },
+      {
+        "full": "Éric Garnier",
+        "family": "Garnier",
+        "initials": "É."
+      },
+      {
+        "full": "Gerhard Bönisch",
+        "family": "Bönisch",
+        "initials": "G."
+      },
+      {
+        "full": "Mark Westoby",
+        "family": "Westoby",
+        "initials": "M."
+      },
+      {
+        "full": "Hendrik Poorter",
+        "family": "Poorter",
+        "initials": "H."
+      },
+      {
+        "full": "Peter B. Reich",
+        "family": "Reich",
+        "initials": "P.B."
+      },
+      {
+        "full": "Angela T. Moles",
+        "family": "Moles",
+        "initials": "A.T."
+      },
+      {
+        "full": "John Dickie",
+        "family": "Dickie",
+        "initials": "J."
+      },
+      {
+        "full": "Andrew N. Gillison",
+        "family": "Gillison",
+        "initials": "A.N."
+      },
+      {
+        "full": "Amy E. Zanne",
+        "family": "Zanne",
+        "initials": "A.E."
+      },
+      {
+        "full": "Jérôme Chave",
+        "family": "Chave",
+        "initials": "J."
+      },
+      {
+        "full": "Stuart Joseph Wright",
+        "family": "Wright",
+        "initials": "S.J."
+      },
+      {
+        "full": "Serge N. Sheremetiev",
+        "family": "Sheremetiev",
+        "initials": "S.N."
+      },
+      {
+        "full": "Hervé Jactel",
+        "family": "Jactel",
+        "initials": "H."
+      },
+      {
+        "full": "Christopher Baraloto",
+        "family": "Baraloto",
+        "initials": "C."
+      },
+      {
+        "full": "Bruno Enrico Leone Cerabolini",
+        "family": "Cerabolini",
+        "initials": "B.E.L."
+      },
+      {
+        "full": "Simon Pierce",
+        "family": "Pierce",
+        "initials": "S."
+      },
+      {
+        "full": "Bill Shipley",
+        "family": "Shipley",
+        "initials": "B."
+      },
+      {
+        "full": "Don Kirkup",
+        "family": "Kirkup",
+        "initials": "D."
+      },
+      {
+        "full": "Fernando Casanoves",
+        "family": "Casanoves",
+        "initials": "F."
+      },
+      {
+        "full": "Julia S. Joswig",
+        "family": "Joswig",
+        "initials": "J.S."
+      },
+      {
+        "full": "Angela Günther",
+        "family": "Günther",
+        "initials": "A."
+      },
+      {
+        "full": "Valeria Falczuk",
+        "family": "Falczuk",
+        "initials": "V."
+      },
+      {
+        "full": "Nadja Rüger",
+        "family": "Rüger",
+        "initials": "N."
+      },
+      {
+        "full": "Miguel D. Mahecha",
+        "family": "Mahecha",
+        "initials": "M.D."
+      },
+      {
+        "full": "Lucas D. Gorné",
+        "family": "Gorné",
+        "initials": "L.D."
+      }
+    ],
+    "cited_by_count": 3912
+  },
+  {
+    "key": "Wright2004",
+    "doi": "10.1038/nature02403",
+    "title": "The worldwide leaf economics spectrum",
+    "journal": "Nature",
+    "year": 2004,
+    "volume": "428",
+    "issue": "6985",
+    "pages": "821–827",
+    "authors": [
+      {
+        "full": "Ian J. Wright",
+        "family": "Wright",
+        "initials": "I.J."
+      },
+      {
+        "full": "Peter B. Reich",
+        "family": "Reich",
+        "initials": "P.B."
+      },
+      {
+        "full": "Mark Westoby",
+        "family": "Westoby",
+        "initials": "M."
+      },
+      {
+        "full": "David D. Ackerly",
+        "family": "Ackerly",
+        "initials": "D.D."
+      },
+      {
+        "full": "Zdravko Baruch",
+        "family": "Baruch",
+        "initials": "Z."
+      },
+      {
+        "full": "Frans Bongers",
+        "family": "Bongers",
+        "initials": "F."
+      },
+      {
+        "full": "Jeannine M. Cavender-Bares",
+        "family": "Cavender-Bares",
+        "initials": "J.M."
+      },
+      {
+        "full": "Terry Chapin",
+        "family": "Chapin",
+        "initials": "T."
+      },
+      {
+        "full": "J. H. C. Cornelissen",
+        "family": "Cornelissen",
+        "initials": "J.H.C."
+      },
+      {
+        "full": "Matthias W. Diemer",
+        "family": "Diemer",
+        "initials": "M.W."
+      },
+      {
+        "full": "Jaume Flexas",
+        "family": "Flexas",
+        "initials": "J."
+      },
+      {
+        "full": "Éric Garnier",
+        "family": "Garnier",
+        "initials": "É."
+      },
+      {
+        "full": "Philip K. Groom",
+        "family": "Groom",
+        "initials": "P.K."
+      },
+      {
+        "full": "Javier Gulías",
+        "family": "Gulías",
+        "initials": "J."
+      },
+      {
+        "full": "Kouki Hikosaka",
+        "family": "Hikosaka",
+        "initials": "K."
+      },
+      {
+        "full": "Byron B. Lamont",
+        "family": "Lamont",
+        "initials": "B.B."
+      },
+      {
+        "full": "Tali D. Lee",
+        "family": "Lee",
+        "initials": "T.D."
+      },
+      {
+        "full": "William Lee",
+        "family": "Lee",
+        "initials": "W."
+      },
+      {
+        "full": "Christopher H. Lusk",
+        "family": "Lusk",
+        "initials": "C.H."
+      },
+      {
+        "full": "Jeremy J. Midgley",
+        "family": "Midgley",
+        "initials": "J.J."
+      },
+      {
+        "full": "Marie‐Laure Navas",
+        "family": "Navas",
+        "initials": "M."
+      },
+      {
+        "full": "Ülo Niinemets",
+        "family": "Niinemets",
+        "initials": "Ü."
+      },
+      {
+        "full": "Jacek Oleksyn",
+        "family": "Oleksyn",
+        "initials": "J."
+      },
+      {
+        "full": "Noriyuki Osada",
+        "family": "Osada",
+        "initials": "N."
+      },
+      {
+        "full": "Hendrik Poorter",
+        "family": "Poorter",
+        "initials": "H."
+      },
+      {
+        "full": "Pieter Poot",
+        "family": "Poot",
+        "initials": "P."
+      },
+      {
+        "full": "Lynda D. Prior",
+        "family": "Prior",
+        "initials": "L.D."
+      },
+      {
+        "full": "V. I. P’yankov",
+        "family": "P’yankov",
+        "initials": "V.I."
+      },
+      {
+        "full": "Catherine Roumet",
+        "family": "Roumet",
+        "initials": "C."
+      },
+      {
+        "full": "Sean C. Thomas",
+        "family": "Thomas",
+        "initials": "S.C."
+      },
+      {
+        "full": "Mark G. Tjoelker",
+        "family": "Tjoelker",
+        "initials": "M.G."
+      },
+      {
+        "full": "Erik J. Veneklaas",
+        "family": "Veneklaas",
+        "initials": "E.J."
+      },
+      {
+        "full": "Rafael Villar",
+        "family": "Villar",
+        "initials": "R."
+      }
+    ],
+    "cited_by_count": 9840
+  },
+  {
+    "key": "Tilman1994",
+    "doi": "10.2307/1939377",
+    "title": "Competition and Biodiversity in Spatially Structured Habitats",
+    "journal": "Ecology",
+    "year": 1994,
+    "volume": "75",
+    "issue": "1",
+    "pages": "2–16",
+    "authors": [
+      {
+        "full": "David G. Tilman",
+        "family": "Tilman",
+        "initials": "D.G."
+      }
+    ],
+    "cited_by_count": 3199
+  },
+  {
+    "key": "Chen2019NatSust",
+    "doi": "10.1038/s41893-019-0220-7",
+    "title": "China and India lead in greening of the world through land-use management",
+    "journal": "Nature Sustainability",
+    "year": 2019,
+    "volume": "2",
+    "issue": "2",
+    "pages": "122–129",
+    "authors": [
+      {
+        "full": "Chi Chen",
+        "family": "Chen",
+        "initials": "C."
+      },
+      {
+        "full": "Taejin Park",
+        "family": "Park",
+        "initials": "T."
+      },
+      {
+        "full": "Xuhui Wang",
+        "family": "Wang",
+        "initials": "X."
+      },
+      {
+        "full": "Shilong L. Piao",
+        "family": "Piao",
+        "initials": "S.L."
+      },
+      {
+        "full": "Baodong Xu",
+        "family": "Xu",
+        "initials": "B."
+      },
+      {
+        "full": "Rajiv Kumar Chaturvedi",
+        "family": "Chaturvedi",
+        "initials": "R.K."
+      },
+      {
+        "full": "Richard Fuchs",
+        "family": "Fuchs",
+        "initials": "R."
+      },
+      {
+        "full": "Victor A. Brovkin",
+        "family": "Brovkin",
+        "initials": "V.A."
+      },
+      {
+        "full": "Philippe Ciais",
+        "family": "Ciais",
+        "initials": "P."
+      },
+      {
+        "full": "Rasmus Fensholt",
+        "family": "Fensholt",
+        "initials": "R."
+      },
+      {
+        "full": "Hans Tømmervik",
+        "family": "Tømmervik",
+        "initials": "H."
+      },
+      {
+        "full": "Govindasamy Bala",
+        "family": "Bala",
+        "initials": "G."
+      },
+      {
+        "full": "Zaichun Zhu",
+        "family": "Zhu",
+        "initials": "Z."
+      },
+      {
+        "full": "Ramakrishna Nemani",
+        "family": "Nemani",
+        "initials": "R."
+      },
+      {
+        "full": "Ranga B. Myneni",
+        "family": "Myneni",
+        "initials": "R.B."
+      }
+    ],
+    "cited_by_count": 3241
+  },
+  {
+    "key": "Hudson2017",
+    "doi": "10.1002/ece3.2579",
+    "title": "The database of the PREDICTS (Projecting Responses of Ecological Diversity In Changing Terrestrial Systems) project",
+    "journal": "Ecology and Evolution",
+    "year": 2016,
+    "volume": "7",
+    "issue": "1",
+    "pages": "145–188",
+    "authors": [
+      {
+        "full": "Lawrence N. Hudson",
+        "family": "Hudson",
+        "initials": "L.N."
+      },
+      {
+        "full": "Tim Newbold",
+        "family": "Newbold",
+        "initials": "T."
+      },
+      {
+        "full": "Sara Contu",
+        "family": "Contu",
+        "initials": "S."
+      },
+      {
+        "full": "Samantha L. L. Hill",
+        "family": "Hill",
+        "initials": "S.L.L."
+      },
+      {
+        "full": "Igor Lysenko",
+        "family": "Lysenko",
+        "initials": "I."
+      },
+      {
+        "full": "Adriana De Palma",
+        "family": "Palma",
+        "initials": "A.D."
+      },
+      {
+        "full": "Helen R. P. Phillips",
+        "family": "Phillips",
+        "initials": "H.R.P."
+      },
+      {
+        "full": "Tamera I Alhusseini",
+        "family": "Alhusseini",
+        "initials": "T.I."
+      },
+      {
+        "full": "Felicity E Bedford",
+        "family": "Bedford",
+        "initials": "F.E."
+      },
+      {
+        "full": "Dominic J. Bennett",
+        "family": "Bennett",
+        "initials": "D.J."
+      },
+      {
+        "full": "Hollie L. Booth",
+        "family": "Booth",
+        "initials": "H.L."
+      },
+      {
+        "full": "Victoria J. Burton",
+        "family": "Burton",
+        "initials": "V.J."
+      },
+      {
+        "full": "Charlotte W T Chng",
+        "family": "Chng",
+        "initials": "C.W.T."
+      },
+      {
+        "full": "Argyrios Choimes",
+        "family": "Choimes",
+        "initials": "A."
+      },
+      {
+        "full": "David L. P. Correia",
+        "family": "Correia",
+        "initials": "D.L.P."
+      },
+      {
+        "full": "Julie Day",
+        "family": "Day",
+        "initials": "J."
+      },
+      {
+        "full": "Susy Echeverría-Londoño",
+        "family": "Echeverría-Londoño",
+        "initials": "S."
+      },
+      {
+        "full": "Susan Emerson",
+        "family": "Emerson",
+        "initials": "S."
+      },
+      {
+        "full": "Di Gao",
+        "family": "Gao",
+        "initials": "D."
+      },
+      {
+        "full": "Morgan Garon",
+        "family": "Garon",
+        "initials": "M."
+      },
+      {
+        "full": "Michelle L. K. Harrison",
+        "family": "Harrison",
+        "initials": "M.L.K."
+      },
+      {
+        "full": "Daniel J. Ingram",
+        "family": "Ingram",
+        "initials": "D.J."
+      },
+      {
+        "full": "Martin Jung",
+        "family": "Jung",
+        "initials": "M."
+      },
+      {
+        "full": "Victoria A. Kemp",
+        "family": "Kemp",
+        "initials": "V.A."
+      },
+      {
+        "full": "Lucinda Kirkpatrick",
+        "family": "Kirkpatrick",
+        "initials": "L."
+      },
+      {
+        "full": "Callum D. Martin",
+        "family": "Martin",
+        "initials": "C.D."
+      },
+      {
+        "full": "Yuan Pan",
+        "family": "Pan",
+        "initials": "Y."
+      },
+      {
+        "full": "Gwilym Pask-Hale",
+        "family": "Pask-Hale",
+        "initials": "G."
+      },
+      {
+        "full": "Edwin Pynegar",
+        "family": "Pynegar",
+        "initials": "E."
+      },
+      {
+        "full": "Alexandra Robinson",
+        "family": "Robinson",
+        "initials": "A."
+      },
+      {
+        "full": "Katia Sánchez-Ortiz",
+        "family": "Sánchez-Ortiz",
+        "initials": "K."
+      },
+      {
+        "full": "Rebecca A. Senior",
+        "family": "Senior",
+        "initials": "R.A."
+      },
+      {
+        "full": "Benno I. Simmons",
+        "family": "Simmons",
+        "initials": "B.I."
+      },
+      {
+        "full": "Hannah J. White",
+        "family": "White",
+        "initials": "H.J."
+      },
+      {
+        "full": "Hanbin Zhang",
+        "family": "Zhang",
+        "initials": "H."
+      },
+      {
+        "full": "Job Aben",
+        "family": "Aben",
+        "initials": "J."
+      },
+      {
+        "full": "Stefan Abrahamczyk",
+        "family": "Abrahamczyk",
+        "initials": "S."
+      },
+      {
+        "full": "Gilbert B. Adum",
+        "family": "Adum",
+        "initials": "G.B."
+      },
+      {
+        "full": "Virginia Aguilar‐Barquero",
+        "family": "Aguilar‐Barquero",
+        "initials": "V."
+      },
+      {
+        "full": "Marcelo A. Aizen",
+        "family": "Aizen",
+        "initials": "M.A."
+      },
+      {
+        "full": "Belén Albertos",
+        "family": "Albertos",
+        "initials": "B."
+      },
+      {
+        "full": "E L Alcala",
+        "family": "Alcala",
+        "initials": "E.L."
+      },
+      {
+        "full": "María del Mar Alguacil",
+        "family": "Alguacil",
+        "initials": "M.D.M."
+      },
+      {
+        "full": "Audrey Alignier",
+        "family": "Alignier",
+        "initials": "A."
+      },
+      {
+        "full": "Marc Ancrenaz",
+        "family": "Ancrenaz",
+        "initials": "M."
+      },
+      {
+        "full": "Alan N. Andersen",
+        "family": "Andersen",
+        "initials": "A.N."
+      },
+      {
+        "full": "Enrique Arbeláez‐Cortés",
+        "family": "Arbeláez‐Cortés",
+        "initials": "E."
+      },
+      {
+        "full": "Inge Armbrecht",
+        "family": "Armbrecht",
+        "initials": "I."
+      },
+      {
+        "full": "Víctor Arroyo‐Rodríguez",
+        "family": "Arroyo‐Rodríguez",
+        "initials": "V."
+      },
+      {
+        "full": "Tom Aumann",
+        "family": "Aumann",
+        "initials": "T."
+      },
+      {
+        "full": "Jan C. Axmacher",
+        "family": "Axmacher",
+        "initials": "J.C."
+      },
+      {
+        "full": "Badrul Azhar",
+        "family": "Azhar",
+        "initials": "B."
+      },
+      {
+        "full": "Adrián B. Azpiroz",
+        "family": "Azpiroz",
+        "initials": "A.B."
+      },
+      {
+        "full": "Lander Baeten",
+        "family": "Baeten",
+        "initials": "L."
+      },
+      {
+        "full": "Adama Bakayoko",
+        "family": "Bakayoko",
+        "initials": "A."
+      },
+      {
+        "full": "Andràs Báldí",
+        "family": "Báldí",
+        "initials": "A."
+      },
+      {
+        "full": "John E. Banks",
+        "family": "Banks",
+        "initials": "J.E."
+      },
+      {
+        "full": "Sharad Kumar Baral",
+        "family": "Baral",
+        "initials": "S.K."
+      },
+      {
+        "full": "Jos Barlow",
+        "family": "Barlow",
+        "initials": "J."
+      },
+      {
+        "full": "B.I.P. Barratt",
+        "family": "Barratt",
+        "initials": "B."
+      },
+      {
+        "full": "Lurdes Barrico",
+        "family": "Barrico",
+        "initials": "L."
+      },
+      {
+        "full": "Paola Bartolommei",
+        "family": "Bartolommei",
+        "initials": "P."
+      },
+      {
+        "full": "Diane M. Barton",
+        "family": "Barton",
+        "initials": "D.M."
+      },
+      {
+        "full": "Yves Basset",
+        "family": "Basset",
+        "initials": "Y."
+      },
+      {
+        "full": "Péter Batáry",
+        "family": "Batáry",
+        "initials": "P."
+      },
+      {
+        "full": "Adam J. Bates",
+        "family": "Bates",
+        "initials": "A.J."
+      },
+      {
+        "full": "Bruno Baur",
+        "family": "Baur",
+        "initials": "B."
+      },
+      {
+        "full": "Erin M. Bayne",
+        "family": "Bayne",
+        "initials": "E.M."
+      },
+      {
+        "full": "Pedro Rui Beja",
+        "family": "Beja",
+        "initials": "P.R."
+      },
+      {
+        "full": "Suzan Benedick",
+        "family": "Benedick",
+        "initials": "S."
+      },
+      {
+        "full": "Åke Berg",
+        "family": "Berg",
+        "initials": "Å."
+      },
+      {
+        "full": "Henry Bernard",
+        "family": "Bernard",
+        "initials": "H."
+      },
+      {
+        "full": "Nicholas Berry",
+        "family": "Berry",
+        "initials": "N."
+      },
+      {
+        "full": "Dinesh Chandra Bhatt",
+        "family": "Bhatt",
+        "initials": "D.C."
+      },
+      {
+        "full": "Jake Emmerson Bicknell",
+        "family": "Bicknell",
+        "initials": "J.E."
+      },
+      {
+        "full": "Jochen H. Bihn",
+        "family": "Bihn",
+        "initials": "J.H."
+      },
+      {
+        "full": "Robin J. Blake",
+        "family": "Blake",
+        "initials": "R.J."
+      },
+      {
+        "full": "Kadiri Serge Bobo",
+        "family": "Bobo",
+        "initials": "K.S."
+      },
+      {
+        "full": "Roberto Bóçon",
+        "family": "Bóçon",
+        "initials": "R."
+      },
+      {
+        "full": "Teun Boekhout",
+        "family": "Boekhout",
+        "initials": "T."
+      },
+      {
+        "full": "Katrin Böhning‐Gaese",
+        "family": "Böhning‐Gaese",
+        "initials": "K."
+      },
+      {
+        "full": "KJ Bonham",
+        "family": "Bonham",
+        "initials": "K."
+      },
+      {
+        "full": "Paulo A. V. Borges",
+        "family": "Borges",
+        "initials": "P.A.V."
+      },
+      {
+        "full": "Sérgio Henrique Borges",
+        "family": "Borges",
+        "initials": "S.H."
+      },
+      {
+        "full": "Céline Boutin",
+        "family": "Boutin",
+        "initials": "C."
+      },
+      {
+        "full": "Jérémy Bouyer",
+        "family": "Bouyer",
+        "initials": "J."
+      },
+      {
+        "full": "Cibele Bragagnolo",
+        "family": "Bragagnolo",
+        "initials": "C."
+      },
+      {
+        "full": "Jodi  S. Brandt",
+        "family": "Brandt",
+        "initials": "J.S."
+      },
+      {
+        "full": "Francis Q. Brearley",
+        "family": "Brearley",
+        "initials": "F.Q."
+      },
+      {
+        "full": "Isabel Brito",
+        "family": "Brito",
+        "initials": "I."
+      },
+      {
+        "full": "Vicenç Bros",
+        "family": "Bros",
+        "initials": "V."
+      },
+      {
+        "full": "Jörg Brunet",
+        "family": "Brunet",
+        "initials": "J."
+      },
+      {
+        "full": "Grzegorz Buczkowski",
+        "family": "Buczkowski",
+        "initials": "G."
+      },
+      {
+        "full": "Christopher M. Buddle",
+        "family": "Buddle",
+        "initials": "C.M."
+      },
+      {
+        "full": "R.J.F. Bugter",
+        "family": "Bugter",
+        "initials": "R."
+      },
+      {
+        "full": "Erika Buscardo",
+        "family": "Buscardo",
+        "initials": "E."
+      },
+      {
+        "full": "Jörn Buse",
+        "family": "Buse",
+        "initials": "J."
+      },
+      {
+        "full": "Jimmy Cabra‐García",
+        "family": "Cabra‐García",
+        "initials": "J."
+      },
+      {
+        "full": "Nilton Carlos Cáceres",
+        "family": "Cáceres",
+        "initials": "N.C."
+      },
+      {
+        "full": "Nicolette L. Cagle",
+        "family": "Cagle",
+        "initials": "N.L."
+      }
+    ],
+    "cited_by_count": 341
+  },
+  {
+    "key": "Sabatini2021",
+    "doi": "10.1111/geb.13346",
+    "title": "sPlotOpen – An environmentally balanced, open‐access, global dataset of vegetation plots",
+    "journal": "Global Ecology and Biogeography",
+    "year": 2021,
+    "volume": "30",
+    "issue": "9",
+    "pages": "1740–1764",
+    "authors": [
+      {
+        "full": "Francesco María Sabatini",
+        "family": "Sabatini",
+        "initials": "F.M."
+      },
+      {
+        "full": "Jonathan Lenoir",
+        "family": "Lenoir",
+        "initials": "J."
+      },
+      {
+        "full": "Tarek Hattab",
+        "family": "Hattab",
+        "initials": "T."
+      },
+      {
+        "full": "Elise Arnst",
+        "family": "Arnst",
+        "initials": "E."
+      },
+      {
+        "full": "Milan Chytrý",
+        "family": "Chytrý",
+        "initials": "M."
+      },
+      {
+        "full": "Jürgen Dengler",
+        "family": "Dengler",
+        "initials": "J."
+      },
+      {
+        "full": "Patrice de Ruffray",
+        "family": "Ruffray",
+        "initials": "P.D."
+      },
+      {
+        "full": "Stephan M. Hennekens",
+        "family": "Hennekens",
+        "initials": "S.M."
+      },
+      {
+        "full": "Ute Jandt",
+        "family": "Jandt",
+        "initials": "U."
+      },
+      {
+        "full": "Florian Jansen",
+        "family": "Jansen",
+        "initials": "F."
+      },
+      {
+        "full": "Borja Jiménez‐Alfaro",
+        "family": "Jiménez‐Alfaro",
+        "initials": "B."
+      },
+      {
+        "full": "Jens Kattge",
+        "family": "Kattge",
+        "initials": "J."
+      },
+      {
+        "full": "Aurora Levesley",
+        "family": "Levesley",
+        "initials": "A."
+      },
+      {
+        "full": "Valério D. Pillar",
+        "family": "Pillar",
+        "initials": "V.D."
+      },
+      {
+        "full": "Oliver Purschke",
+        "family": "Purschke",
+        "initials": "O."
+      },
+      {
+        "full": "Brody Sandel",
+        "family": "Sandel",
+        "initials": "B."
+      },
+      {
+        "full": "Fahmida Sultana",
+        "family": "Sultana",
+        "initials": "F."
+      },
+      {
+        "full": "Tsipe Aavik",
+        "family": "Aavik",
+        "initials": "T."
+      },
+      {
+        "full": "Svetlana Aćić",
+        "family": "Aćić",
+        "initials": "S."
+      },
+      {
+        "full": "Alicia Teresa Rosario Acosta",
+        "family": "Acosta",
+        "initials": "A.T.R."
+      },
+      {
+        "full": "Emiliano Agrillo",
+        "family": "Agrillo",
+        "initials": "E."
+      },
+      {
+        "full": "Miguel Álvarez",
+        "family": "Álvarez",
+        "initials": "M."
+      },
+      {
+        "full": "Iva Apostolova",
+        "family": "Apostolova",
+        "initials": "I."
+      },
+      {
+        "full": "Mohammed Abu Sayed Arfin Khan",
+        "family": "Khan",
+        "initials": "M.A.S.A."
+      },
+      {
+        "full": "Luzmila Arroyo",
+        "family": "Arroyo",
+        "initials": "L."
+      },
+      {
+        "full": "Fabio Attorre",
+        "family": "Attorre",
+        "initials": "F."
+      },
+      {
+        "full": "Isabelle Aubin",
+        "family": "Aubin",
+        "initials": "I."
+      },
+      {
+        "full": "Arindam Banerjee",
+        "family": "Banerjee",
+        "initials": "A."
+      },
+      {
+        "full": "Marijn Bauters",
+        "family": "Bauters",
+        "initials": "M."
+      },
+      {
+        "full": "Yves Bergeron",
+        "family": "Bergeron",
+        "initials": "Y."
+      },
+      {
+        "full": "Erwin Bergmeier",
+        "family": "Bergmeier",
+        "initials": "E."
+      },
+      {
+        "full": "Idoia Biurrun",
+        "family": "Biurrun",
+        "initials": "I."
+      },
+      {
+        "full": "Anne D. Bjorkman",
+        "family": "Bjorkman",
+        "initials": "A.D."
+      },
+      {
+        "full": "Gianmaria Bonari",
+        "family": "Bonari",
+        "initials": "G."
+      },
+      {
+        "full": "В. В. Бондарева",
+        "family": "Бондарева",
+        "initials": "В.В."
+      },
+      {
+        "full": "Jörg Brunet",
+        "family": "Brunet",
+        "initials": "J."
+      },
+      {
+        "full": "Andraž Čarni",
+        "family": "Čarni",
+        "initials": "A."
+      },
+      {
+        "full": "Laura Casella",
+        "family": "Casella",
+        "initials": "L."
+      },
+      {
+        "full": "Luis Cayuela",
+        "family": "Cayuela",
+        "initials": "L."
+      },
+      {
+        "full": "Tomáš Černý",
+        "family": "Černý",
+        "initials": "T."
+      },
+      {
+        "full": "Victor V. Chepinoga",
+        "family": "Chepinoga",
+        "initials": "V.V."
+      },
+      {
+        "full": "János Csiky",
+        "family": "Csiky",
+        "initials": "J."
+      },
+      {
+        "full": "Renata Ćušterevska",
+        "family": "Ćušterevska",
+        "initials": "R."
+      },
+      {
+        "full": "Els De Bie",
+        "family": "Bie",
+        "initials": "E.D."
+      },
+      {
+        "full": "André Luís de Gasper",
+        "family": "Gasper",
+        "initials": "A.L.D."
+      },
+      {
+        "full": "Michele De Sanctis",
+        "family": "Sanctis",
+        "initials": "M.D."
+      },
+      {
+        "full": "Panayotis Dimopoulos",
+        "family": "Dimopoulos",
+        "initials": "P."
+      },
+      {
+        "full": "Jiří Doležal",
+        "family": "Doležal",
+        "initials": "J."
+      },
+      {
+        "full": "Tetiana Dziuba",
+        "family": "Dziuba",
+        "initials": "T."
+      },
+      {
+        "full": "Mohamed A. El‐Sheikh",
+        "family": "El‐Sheikh",
+        "initials": "M.A."
+      },
+      {
+        "full": "Brian J. Enquist",
+        "family": "Enquist",
+        "initials": "B.J."
+      },
+      {
+        "full": "Jörg Ewald",
+        "family": "Ewald",
+        "initials": "J."
+      },
+      {
+        "full": "Farideh Fazayeli",
+        "family": "Fazayeli",
+        "initials": "F."
+      },
+      {
+        "full": "Richard Field",
+        "family": "Field",
+        "initials": "R."
+      },
+      {
+        "full": "Manfred Finckh",
+        "family": "Finckh",
+        "initials": "M."
+      },
+      {
+        "full": "Sophie Gachet",
+        "family": "Gachet",
+        "initials": "S."
+      },
+      {
+        "full": "António Galán de Mera",
+        "family": "Mera",
+        "initials": "A.G.D."
+      },
+      {
+        "full": "Emmanuel Garbolino",
+        "family": "Garbolino",
+        "initials": "E."
+      },
+      {
+        "full": "Hamid Gholizadeh",
+        "family": "Gholizadeh",
+        "initials": "H."
+      },
+      {
+        "full": "Melisa A. Giorgis",
+        "family": "Giorgis",
+        "initials": "M.A."
+      },
+      {
+        "full": "Valentin B. Golub",
+        "family": "Golub",
+        "initials": "V.B."
+      },
+      {
+        "full": "Inger Greve Alsos",
+        "family": "Alsos",
+        "initials": "I.G."
+      },
+      {
+        "full": "John‐Arvid Grytnes",
+        "family": "Grytnes",
+        "initials": "J."
+      },
+      {
+        "full": "Greg R. Guerin",
+        "family": "Guerin",
+        "initials": "G.R."
+      },
+      {
+        "full": "Álvaro G. Gutiérrez",
+        "family": "Gutiérrez",
+        "initials": "Á.G."
+      },
+      {
+        "full": "Sylvia Haider",
+        "family": "Haider",
+        "initials": "S."
+      },
+      {
+        "full": "Mohamed Zakaria Hatim",
+        "family": "Hatim",
+        "initials": "M.Z."
+      },
+      {
+        "full": "Bruno Hérault",
+        "family": "Hérault",
+        "initials": "B."
+      },
+      {
+        "full": "Guillermo Hinojos Mendoza",
+        "family": "Mendoza",
+        "initials": "G.H."
+      },
+      {
+        "full": "Norbert Hölzel",
+        "family": "Hölzel",
+        "initials": "N."
+      },
+      {
+        "full": "Jürgen Homeier",
+        "family": "Homeier",
+        "initials": "J."
+      },
+      {
+        "full": "Wannes Hubau",
+        "family": "Hubau",
+        "initials": "W."
+      },
+      {
+        "full": "Adrian Indreica",
+        "family": "Indreica",
+        "initials": "A."
+      },
+      {
+        "full": "John Janssen",
+        "family": "Janssen",
+        "initials": "J."
+      },
+      {
+        "full": "Birgit Jedrzejek",
+        "family": "Jedrzejek",
+        "initials": "B."
+      },
+      {
+        "full": "Anke Jentsch",
+        "family": "Jentsch",
+        "initials": "A."
+      },
+      {
+        "full": "Norbert Jürgens",
+        "family": "Jürgens",
+        "initials": "N."
+      },
+      {
+        "full": "Zygmunt Kącki",
+        "family": "Kącki",
+        "initials": "Z."
+      },
+      {
+        "full": "Jutta Kapfer",
+        "family": "Kapfer",
+        "initials": "J."
+      },
+      {
+        "full": "Dirk Nikolaus Karger",
+        "family": "Karger",
+        "initials": "D.N."
+      },
+      {
+        "full": "Ali Kavgacı",
+        "family": "Kavgacı",
+        "initials": "A."
+      },
+      {
+        "full": "Elizabeth Kearsley",
+        "family": "Kearsley",
+        "initials": "E."
+      },
+      {
+        "full": "Michael R. Kessler",
+        "family": "Kessler",
+        "initials": "M.R."
+      },
+      {
+        "full": "Larisa Khanina",
+        "family": "Khanina",
+        "initials": "L."
+      },
+      {
+        "full": "Timothy J. Killeen",
+        "family": "Killeen",
+        "initials": "T.J."
+      },
+      {
+        "full": "Andrey Yu. Korolyuk",
+        "family": "Korolyuk",
+        "initials": "A.Y."
+      },
+      {
+        "full": "Holger Kreft",
+        "family": "Kreft",
+        "initials": "H."
+      },
+      {
+        "full": "Hjalmar S. Kühl",
+        "family": "Kühl",
+        "initials": "H.S."
+      },
+      {
+        "full": "Анна Аркадіївна Куземко",
+        "family": "Куземко",
+        "initials": "А.А."
+      },
+      {
+        "full": "Flavia Landucci",
+        "family": "Landucci",
+        "initials": "F."
+      },
+      {
+        "full": "Attila Lengyel",
+        "family": "Lengyel",
+        "initials": "A."
+      },
+      {
+        "full": "Frederic Lens",
+        "family": "Lens",
+        "initials": "F."
+      },
+      {
+        "full": "Débora Vanessa Lingner",
+        "family": "Lingner",
+        "initials": "D.V."
+      },
+      {
+        "full": "Hongyan Liu",
+        "family": "Liu",
+        "initials": "H."
+      },
+      {
+        "full": "Tatiana Lysenko",
+        "family": "Lysenko",
+        "initials": "T."
+      },
+      {
+        "full": "Miguel D. Mahecha",
+        "family": "Mahecha",
+        "initials": "M.D."
+      },
+      {
+        "full": "Corrado Marcenò",
+        "family": "Marcenò",
+        "initials": "C."
+      },
+      {
+        "full": "Vasiliy B. Martynenko",
+        "family": "Martynenko",
+        "initials": "V.B."
+      },
+      {
+        "full": "Jesper Erenskjold Moeslund",
+        "family": "Moeslund",
+        "initials": "J.E."
+      },
+      {
+        "full": "Abel Lorenzo Monteagudo Mendoza",
+        "family": "Mendoza",
+        "initials": "A.L.M."
+      }
+    ],
+    "cited_by_count": 169
+  },
+  {
+    "key": "Kattge2020",
+    "doi": "10.1111/gcb.14904",
+    "title": "TRY plant trait database – enhanced coverage and open access",
+    "journal": "Global Change Biology",
+    "year": 2019,
+    "volume": "26",
+    "issue": "1",
+    "pages": "119–188",
+    "authors": [
+      {
+        "full": "Jens Kattge",
+        "family": "Kattge",
+        "initials": "J."
+      },
+      {
+        "full": "Gerhard Bönisch",
+        "family": "Bönisch",
+        "initials": "G."
+      },
+      {
+        "full": "Sandra M. Díaz",
+        "family": "Díaz",
+        "initials": "S.M."
+      },
+      {
+        "full": "Sandra Lavorel",
+        "family": "Lavorel",
+        "initials": "S."
+      },
+      {
+        "full": "Iain Colin Prentice",
+        "family": "Prentice",
+        "initials": "I.C."
+      },
+      {
+        "full": "Paul Leadley",
+        "family": "Leadley",
+        "initials": "P."
+      },
+      {
+        "full": "Susanne Tautenhahn",
+        "family": "Tautenhahn",
+        "initials": "S."
+      },
+      {
+        "full": "Gijsbert D. A. Werner",
+        "family": "Werner",
+        "initials": "G.D.A."
+      },
+      {
+        "full": "Tuomas Aakala",
+        "family": "Aakala",
+        "initials": "T."
+      },
+      {
+        "full": "Mehdi Abedi",
+        "family": "Abedi",
+        "initials": "M."
+      },
+      {
+        "full": "Alicia Teresa Rosario Acosta",
+        "family": "Acosta",
+        "initials": "A.T.R."
+      },
+      {
+        "full": "George C. Adamidis",
+        "family": "Adamidis",
+        "initials": "G.C."
+      },
+      {
+        "full": "Kairi Adamson",
+        "family": "Adamson",
+        "initials": "K."
+      },
+      {
+        "full": "Masahiro Aiba",
+        "family": "Aiba",
+        "initials": "M."
+      },
+      {
+        "full": "Cécile Hélène Albert",
+        "family": "Albert",
+        "initials": "C.H."
+      },
+      {
+        "full": "Julio M. Alcántara",
+        "family": "Alcántara",
+        "initials": "J.M."
+      },
+      {
+        "full": "Carolina Alcázar-Caicedo",
+        "family": "Alcázar-Caicedo",
+        "initials": "C."
+      },
+      {
+        "full": "Izabela Fonseca Aleixo",
+        "family": "Aleixo",
+        "initials": "I.F."
+      },
+      {
+        "full": "Hamada E. Ali",
+        "family": "Ali",
+        "initials": "H.E."
+      },
+      {
+        "full": "Bernard Amiaud",
+        "family": "Amiaud",
+        "initials": "B."
+      },
+      {
+        "full": "Christian Ammer",
+        "family": "Ammer",
+        "initials": "C."
+      },
+      {
+        "full": "Mariano Martin Amoroso",
+        "family": "Amoroso",
+        "initials": "M.M."
+      },
+      {
+        "full": "Madhur Anand",
+        "family": "Anand",
+        "initials": "M."
+      },
+      {
+        "full": "C. Anderson",
+        "family": "Anderson",
+        "initials": "C."
+      },
+      {
+        "full": "Niels P. R. Anten",
+        "family": "Anten",
+        "initials": "N.P.R."
+      },
+      {
+        "full": "Joseph A. Antos",
+        "family": "Antos",
+        "initials": "J.A."
+      },
+      {
+        "full": "Deborah M. G. Apgaua",
+        "family": "Apgaua",
+        "initials": "D.M.G."
+      },
+      {
+        "full": "Tia‐Lynn Ashman",
+        "family": "Ashman",
+        "initials": "T."
+      },
+      {
+        "full": "Degi Harja Asmara",
+        "family": "Asmara",
+        "initials": "D.H."
+      },
+      {
+        "full": "Gregory P. Asner",
+        "family": "Asner",
+        "initials": "G.P."
+      },
+      {
+        "full": "Michael J. Aspinwall",
+        "family": "Aspinwall",
+        "initials": "M.J."
+      },
+      {
+        "full": "Owen K. Atkin",
+        "family": "Atkin",
+        "initials": "O.K."
+      },
+      {
+        "full": "Isabelle Aubin",
+        "family": "Aubin",
+        "initials": "I."
+      },
+      {
+        "full": "Lars Baastrup‐Spohr",
+        "family": "Baastrup‐Spohr",
+        "initials": "L."
+      },
+      {
+        "full": "Khadijeh Bahalkeh",
+        "family": "Bahalkeh",
+        "initials": "K."
+      },
+      {
+        "full": "Michael Bahn",
+        "family": "Bahn",
+        "initials": "M."
+      },
+      {
+        "full": "Timothy R. Baker",
+        "family": "Baker",
+        "initials": "T.R."
+      },
+      {
+        "full": "William J. Baker",
+        "family": "Baker",
+        "initials": "W.J."
+      },
+      {
+        "full": "Jan Pouwel Bakker",
+        "family": "Bakker",
+        "initials": "J.P."
+      },
+      {
+        "full": "Dennis Baldocchi",
+        "family": "Baldocchi",
+        "initials": "D."
+      },
+      {
+        "full": "Jennifer L. Baltzer",
+        "family": "Baltzer",
+        "initials": "J.L."
+      },
+      {
+        "full": "Arindam Banerjee",
+        "family": "Banerjee",
+        "initials": "A."
+      },
+      {
+        "full": "Anne Baranger",
+        "family": "Baranger",
+        "initials": "A."
+      },
+      {
+        "full": "Jos Barlow",
+        "family": "Barlow",
+        "initials": "J."
+      },
+      {
+        "full": "Diego R. Barneche",
+        "family": "Barneche",
+        "initials": "D.R."
+      },
+      {
+        "full": "Zdravko Baruch",
+        "family": "Baruch",
+        "initials": "Z."
+      },
+      {
+        "full": "Denis Bastianelli",
+        "family": "Bastianelli",
+        "initials": "D."
+      },
+      {
+        "full": "John J. Battles",
+        "family": "Battles",
+        "initials": "J.J."
+      },
+      {
+        "full": "William L. Bauerle",
+        "family": "Bauerle",
+        "initials": "W.L."
+      },
+      {
+        "full": "Marijn Bauters",
+        "family": "Bauters",
+        "initials": "M."
+      },
+      {
+        "full": "Erika Bazzato",
+        "family": "Bazzato",
+        "initials": "E."
+      },
+      {
+        "full": "Michael Beckmann",
+        "family": "Beckmann",
+        "initials": "M."
+      },
+      {
+        "full": "Hans Beeckman",
+        "family": "Beeckman",
+        "initials": "H."
+      },
+      {
+        "full": "Carl Beierkuhnlein",
+        "family": "Beierkuhnlein",
+        "initials": "C."
+      },
+      {
+        "full": "Renée M. Bekker",
+        "family": "Bekker",
+        "initials": "R.M."
+      },
+      {
+        "full": "Gavin Belfry",
+        "family": "Belfry",
+        "initials": "G."
+      },
+      {
+        "full": "Michaël Belluau",
+        "family": "Belluau",
+        "initials": "M."
+      },
+      {
+        "full": "Mirela Beloiu",
+        "family": "Beloiu",
+        "initials": "M."
+      },
+      {
+        "full": "Raquel Benavides",
+        "family": "Benavides",
+        "initials": "R."
+      },
+      {
+        "full": "Lahcen Benomar",
+        "family": "Benomar",
+        "initials": "L."
+      },
+      {
+        "full": "Mary Lee Berdugo‐Lattke",
+        "family": "Berdugo‐Lattke",
+        "initials": "M.L."
+      },
+      {
+        "full": "Érika Berenguer",
+        "family": "Berenguer",
+        "initials": "É."
+      },
+      {
+        "full": "Rodrigo Scarton Bergamin",
+        "family": "Bergamin",
+        "initials": "R.S."
+      },
+      {
+        "full": "Joana Bergmann",
+        "family": "Bergmann",
+        "initials": "J."
+      },
+      {
+        "full": "Marcos Bergmann Carlucci",
+        "family": "Carlucci",
+        "initials": "M.B."
+      },
+      {
+        "full": "Logan T. Berner",
+        "family": "Berner",
+        "initials": "L.T."
+      },
+      {
+        "full": "Markus Bernhardt‐Römermann",
+        "family": "Bernhardt‐Römermann",
+        "initials": "M."
+      },
+      {
+        "full": "Christof Bigler",
+        "family": "Bigler",
+        "initials": "C."
+      },
+      {
+        "full": "Anne D. Bjorkman",
+        "family": "Bjorkman",
+        "initials": "A.D."
+      },
+      {
+        "full": "Chris J. Blackman",
+        "family": "Blackman",
+        "initials": "C.J."
+      },
+      {
+        "full": "Carolina Casagrande Blanco",
+        "family": "Blanco",
+        "initials": "C.C."
+      },
+      {
+        "full": "Benjamin Wong Blonder",
+        "family": "Blonder",
+        "initials": "B.W."
+      },
+      {
+        "full": "Dana M. Blumenthal",
+        "family": "Blumenthal",
+        "initials": "D.M."
+      },
+      {
+        "full": "Kelly T. Bocanegra‐González",
+        "family": "Bocanegra‐González",
+        "initials": "K.T."
+      },
+      {
+        "full": "Pascal Boeckx",
+        "family": "Boeckx",
+        "initials": "P."
+      },
+      {
+        "full": "Stephanie Bohlman",
+        "family": "Bohlman",
+        "initials": "S."
+      },
+      {
+        "full": "Katrin Böhning‐Gaese",
+        "family": "Böhning‐Gaese",
+        "initials": "K."
+      },
+      {
+        "full": "Laura Boisvert‐Marsh",
+        "family": "Boisvert‐Marsh",
+        "initials": "L."
+      },
+      {
+        "full": "William John Bond",
+        "family": "Bond",
+        "initials": "W.J."
+      },
+      {
+        "full": "Ben Bond‐Lamberty",
+        "family": "Bond‐Lamberty",
+        "initials": "B."
+      },
+      {
+        "full": "Arnoud Boom",
+        "family": "Boom",
+        "initials": "A."
+      },
+      {
+        "full": "Coline C. F. Boonman",
+        "family": "Boonman",
+        "initials": "C.C.F."
+      },
+      {
+        "full": "Kauane Maiara Bordin",
+        "family": "Bordin",
+        "initials": "K.M."
+      },
+      {
+        "full": "Elizabeth H. Boughton",
+        "family": "Boughton",
+        "initials": "E.H."
+      },
+      {
+        "full": "Vanessa Boukili",
+        "family": "Boukili",
+        "initials": "V."
+      },
+      {
+        "full": "David M. J. S. Bowman",
+        "family": "Bowman",
+        "initials": "D.M.J.S."
+      },
+      {
+        "full": "Sandra Bravo",
+        "family": "Bravo",
+        "initials": "S."
+      },
+      {
+        "full": "Marco R. Brendel",
+        "family": "Brendel",
+        "initials": "M.R."
+      },
+      {
+        "full": "Martin R. Broadley",
+        "family": "Broadley",
+        "initials": "M.R."
+      },
+      {
+        "full": "Kerry A. Brown",
+        "family": "Brown",
+        "initials": "K.A."
+      },
+      {
+        "full": "Helge Bruelheide",
+        "family": "Bruelheide",
+        "initials": "H."
+      },
+      {
+        "full": "Federico Brumnich",
+        "family": "Brumnich",
+        "initials": "F."
+      },
+      {
+        "full": "Hans Henrik Bruun",
+        "family": "Bruun",
+        "initials": "H.H."
+      },
+      {
+        "full": "David Bruy",
+        "family": "Bruy",
+        "initials": "D."
+      },
+      {
+        "full": "Serra-Willow Buchanan",
+        "family": "Buchanan",
+        "initials": "S."
+      },
+      {
+        "full": "Solveig Franziska Bucher",
+        "family": "Bucher",
+        "initials": "S.F."
+      },
+      {
+        "full": "Nina Buchmann",
+        "family": "Buchmann",
+        "initials": "N."
+      },
+      {
+        "full": "Robert Buitenwerf",
+        "family": "Buitenwerf",
+        "initials": "R."
+      },
+      {
+        "full": "Daniel E. Bunker",
+        "family": "Bunker",
+        "initials": "D.E."
+      },
+      {
+        "full": "Jana Bürger",
+        "family": "Bürger",
+        "initials": "J."
+      }
+    ],
+    "cited_by_count": 2504
+  },
+  {
+    "key": "Tuanmu2014",
+    "doi": "10.1111/geb.12182",
+    "title": "A global 1‐km consensus land‐cover product for biodiversity and ecosystem modelling",
+    "journal": "Global Ecology and Biogeography",
+    "year": 2014,
+    "volume": "23",
+    "issue": "9",
+    "pages": "1031–1045",
+    "authors": [
+      {
+        "full": "Mao‐Ning Tuanmu",
+        "family": "Tuanmu",
+        "initials": "M."
+      },
+      {
+        "full": "Walter Jetz",
+        "family": "Jetz",
+        "initials": "W."
+      }
+    ],
+    "cited_by_count": 567
+  },
+  {
+    "key": "Mu2022",
+    "doi": "10.1038/s41597-022-01284-8",
+    "title": "A global record of annual terrestrial Human Footprint dataset from 2000 to 2018",
+    "journal": "Scientific Data",
+    "year": 2022,
+    "volume": "9",
+    "issue": "1",
+    "pages": "176",
+    "authors": [
+      {
+        "full": "Haowei Mu",
+        "family": "Mu",
+        "initials": "H."
+      },
+      {
+        "full": "Xuecao Li",
+        "family": "Li",
+        "initials": "X."
+      },
+      {
+        "full": "Yanan Wen",
+        "family": "Wen",
+        "initials": "Y."
+      },
+      {
+        "full": "Jianxi Huang",
+        "family": "Huang",
+        "initials": "J."
+      },
+      {
+        "full": "Peijun Du",
+        "family": "Du",
+        "initials": "P."
+      },
+      {
+        "full": "Wei Su",
+        "family": "Su",
+        "initials": "W."
+      },
+      {
+        "full": "Shuangxi Miao",
+        "family": "Miao",
+        "initials": "S."
+      },
+      {
+        "full": "Mengqing Geng",
+        "family": "Geng",
+        "initials": "M."
+      }
+    ],
+    "cited_by_count": 888
+  },
+  {
+    "key": "Li2020NTL",
+    "doi": "10.1038/s41597-020-0510-y",
+    "title": "A harmonized global nighttime light dataset 1992–2018",
+    "journal": "Scientific Data",
+    "year": 2020,
+    "volume": "7",
+    "issue": "1",
+    "pages": "168",
+    "authors": [
+      {
+        "full": "Xuecao Li",
+        "family": "Li",
+        "initials": "X."
+      },
+      {
+        "full": "Yuyu Zhou",
+        "family": "Zhou",
+        "initials": "Y."
+      },
+      {
+        "full": "Min Jie Zhao",
+        "family": "Zhao",
+        "initials": "M.J."
+      },
+      {
+        "full": "Xia Zhao",
+        "family": "Zhao",
+        "initials": "X."
+      }
+    ],
+    "cited_by_count": 817
+  },
+  {
+    "key": "Dinerstein2017",
+    "doi": "10.1093/biosci/bix014",
+    "title": "An Ecoregion-Based Approach to Protecting Half the Terrestrial Realm",
+    "journal": "BioScience",
+    "year": 2017,
+    "volume": "67",
+    "issue": "6",
+    "pages": "534–545",
+    "authors": [
+      {
+        "full": "Eric Dinerstein",
+        "family": "Dinerstein",
+        "initials": "E."
+      },
+      {
+        "full": "David M. Olson",
+        "family": "Olson",
+        "initials": "D.M."
+      },
+      {
+        "full": "Anup R. Joshi",
+        "family": "Joshi",
+        "initials": "A.R."
+      },
+      {
+        "full": "Carly Vynne",
+        "family": "Vynne",
+        "initials": "C."
+      },
+      {
+        "full": "Neil David Burgess",
+        "family": "Burgess",
+        "initials": "N.D."
+      },
+      {
+        "full": "Eric Wikramanayake",
+        "family": "Wikramanayake",
+        "initials": "E."
+      },
+      {
+        "full": "Nathan R. Hahn",
+        "family": "Hahn",
+        "initials": "N.R."
+      },
+      {
+        "full": "Suzanne Palminteri",
+        "family": "Palminteri",
+        "initials": "S."
+      },
+      {
+        "full": "Prashant Hedao",
+        "family": "Hedao",
+        "initials": "P."
+      },
+      {
+        "full": "Reed F. Noss",
+        "family": "Noss",
+        "initials": "R.F."
+      },
+      {
+        "full": "Matt Hansen",
+        "family": "Hansen",
+        "initials": "M."
+      },
+      {
+        "full": "Harvey Locke",
+        "family": "Locke",
+        "initials": "H."
+      },
+      {
+        "full": "Erle C. Ellis",
+        "family": "Ellis",
+        "initials": "E.C."
+      },
+      {
+        "full": "Benjamin S. Jones",
+        "family": "Jones",
+        "initials": "B.S."
+      },
+      {
+        "full": "Charles Victor Barber",
+        "family": "Barber",
+        "initials": "C.V."
+      },
+      {
+        "full": "Randy Hayes",
+        "family": "Hayes",
+        "initials": "R."
+      },
+      {
+        "full": "Cyril Kormos",
+        "family": "Kormos",
+        "initials": "C."
+      },
+      {
+        "full": "Vance Martin",
+        "family": "Martin",
+        "initials": "V."
+      },
+      {
+        "full": "Eileen L. Crist",
+        "family": "Crist",
+        "initials": "E.L."
+      },
+      {
+        "full": "Wes Sechrest",
+        "family": "Sechrest",
+        "initials": "W."
+      },
+      {
+        "full": "Lori Price",
+        "family": "Price",
+        "initials": "L."
+      },
+      {
+        "full": "Jonathan E. M. Baillie",
+        "family": "Baillie",
+        "initials": "J.E.M."
+      },
+      {
+        "full": "Don Weeden",
+        "family": "Weeden",
+        "initials": "D."
+      },
+      {
+        "full": "Kierán Suckling",
+        "family": "Suckling",
+        "initials": "K."
+      },
+      {
+        "full": "Crystal Davis",
+        "family": "Davis",
+        "initials": "C."
+      },
+      {
+        "full": "Nigel C. Sizer",
+        "family": "Sizer",
+        "initials": "N.C."
+      },
+      {
+        "full": "Rebecca Moore",
+        "family": "Moore",
+        "initials": "R."
+      },
+      {
+        "full": "David Thau",
+        "family": "Thau",
+        "initials": "D."
+      },
+      {
+        "full": "Tanya Birch",
+        "family": "Birch",
+        "initials": "T."
+      },
+      {
+        "full": "Peter V. Potapov",
+        "family": "Potapov",
+        "initials": "P.V."
+      },
+      {
+        "full": "Svetlana A. Turubanova",
+        "family": "Turubanova",
+        "initials": "S.A."
+      },
+      {
+        "full": "Alexandra Tyukavina",
+        "family": "Tyukavina",
+        "initials": "A."
+      },
+      {
+        "full": "Nadia de Souza",
+        "family": "Souza",
+        "initials": "N.D."
+      },
+      {
+        "full": "Lilian Pintea",
+        "family": "Pintea",
+        "initials": "L."
+      },
+      {
+        "full": "José Carlos Brito",
+        "family": "Brito",
+        "initials": "J.C."
+      },
+      {
+        "full": "Othman Llewellyn",
+        "family": "Llewellyn",
+        "initials": "O."
+      },
+      {
+        "full": "Anthony George Miller",
+        "family": "Miller",
+        "initials": "A.G."
+      },
+      {
+        "full": "Annette Patzelt",
+        "family": "Patzelt",
+        "initials": "A."
+      },
+      {
+        "full": "Shahina A. Ghazanfar",
+        "family": "Ghazanfar",
+        "initials": "S.A."
+      },
+      {
+        "full": "Jonathan R. Timberlake",
+        "family": "Timberlake",
+        "initials": "J.R."
+      },
+      {
+        "full": "H. Klöser",
+        "family": "Klöser",
+        "initials": "H."
+      },
+      {
+        "full": "Yara Shennan‐Farpón",
+        "family": "Shennan‐Farpón",
+        "initials": "Y."
+      },
+      {
+        "full": "Roeland Kindt",
+        "family": "Kindt",
+        "initials": "R."
+      },
+      {
+        "full": "Jens‐Peter Barnekow Lillesø",
+        "family": "Lillesø",
+        "initials": "J.B."
+      },
+      {
+        "full": "Paulo van Breugel",
+        "family": "Breugel",
+        "initials": "P.V."
+      },
+      {
+        "full": "Lars Graudal",
+        "family": "Graudal",
+        "initials": "L."
+      },
+      {
+        "full": "Maianna Voge",
+        "family": "Voge",
+        "initials": "M."
+      },
+      {
+        "full": "Khalaf F. Al-Shammari",
+        "family": "Al-Shammari",
+        "initials": "K.F."
+      },
+      {
+        "full": "Muhammad Saleem",
+        "family": "Saleem",
+        "initials": "M."
+      }
+    ],
+    "cited_by_count": 2986
+  },
+  {
+    "key": "Fick2017",
+    "doi": "10.1002/joc.5086",
+    "title": "WorldClim 2: new 1‐km spatial resolution climate surfaces for global land areas",
+    "journal": "International Journal of Climatology",
+    "year": 2017,
+    "volume": "37",
+    "issue": "12",
+    "pages": "4302–4315",
+    "authors": [
+      {
+        "full": "Stephen E. Fick",
+        "family": "Fick",
+        "initials": "S.E."
+      },
+      {
+        "full": "Robert J. Hijmans",
+        "family": "Hijmans",
+        "initials": "R.J."
+      }
+    ],
+    "cited_by_count": 20005
+  },
+  {
+    "key": "SunAbraham2021",
+    "doi": "10.1016/j.jeconom.2020.09.006",
+    "title": "Estimating dynamic treatment effects in event studies with heterogeneous treatment effects",
+    "journal": "Journal of Econometrics",
+    "year": 2020,
+    "volume": "225",
+    "issue": "2",
+    "pages": "175–199",
+    "authors": [
+      {
+        "full": "Liyang Sun",
+        "family": "Sun",
+        "initials": "L."
+      },
+      {
+        "full": "Sarah Abraham",
+        "family": "Abraham",
+        "initials": "S."
+      }
+    ],
+    "cited_by_count": 7532
+  },
+  {
+    "key": "Ploton2020",
+    "doi": "10.1038/s41467-020-18321-y",
+    "title": "Spatial validation reveals poor predictive performance of large-scale ecological mapping models",
+    "journal": "Nature Communications",
+    "year": 2020,
+    "volume": "11",
+    "issue": "1",
+    "pages": "4540",
+    "authors": [
+      {
+        "full": "Pierre Ploton",
+        "family": "Ploton",
+        "initials": "P."
+      },
+      {
+        "full": "Frédéric Mortier",
+        "family": "Mortier",
+        "initials": "F."
+      },
+      {
+        "full": "Maxime Réjou‐Méchain",
+        "family": "Réjou‐Méchain",
+        "initials": "M."
+      },
+      {
+        "full": "Nicolas Barbier",
+        "family": "Barbier",
+        "initials": "N."
+      },
+      {
+        "full": "Nicolas Picard",
+        "family": "Picard",
+        "initials": "N."
+      },
+      {
+        "full": "Vivien Rossi",
+        "family": "Rossi",
+        "initials": "V."
+      },
+      {
+        "full": "Carsten F. Dormann",
+        "family": "Dormann",
+        "initials": "C.F."
+      },
+      {
+        "full": "Guillaume Cornu",
+        "family": "Cornu",
+        "initials": "G."
+      },
+      {
+        "full": "Gaëlle Viennois",
+        "family": "Viennois",
+        "initials": "G."
+      },
+      {
+        "full": "Nicolas Bayol",
+        "family": "Bayol",
+        "initials": "N."
+      },
+      {
+        "full": "Alexei Lyapustin",
+        "family": "Lyapustin",
+        "initials": "A."
+      },
+      {
+        "full": "Sylvie Gourlet‐Fleury",
+        "family": "Gourlet‐Fleury",
+        "initials": "S."
+      },
+      {
+        "full": "Raphaël Pélissier",
+        "family": "Pélissier",
+        "initials": "R."
+      }
+    ],
+    "cited_by_count": 1359
+  },
+  {
+    "key": "MeyerPebesma2021",
+    "doi": "10.1111/2041-210x.13650",
+    "title": "Predicting into unknown space? Estimating the area of applicability of spatial prediction models",
+    "journal": "Methods in Ecology and Evolution",
+    "year": 2021,
+    "volume": "12",
+    "issue": "9",
+    "pages": "1620–1633",
+    "authors": [
+      {
+        "full": "Hanna Meyer",
+        "family": "Meyer",
+        "initials": "H."
+      },
+      {
+        "full": "Edzer J Pebesma",
+        "family": "Pebesma",
+        "initials": "E.J."
+      }
+    ],
+    "cited_by_count": 981
+  },
+  {
+    "key": "Roberts2017",
+    "doi": "10.1111/ecog.02881",
+    "title": "Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+    "journal": "Ecography",
+    "year": 2017,
+    "volume": "40",
+    "issue": "8",
+    "pages": "913–929",
+    "authors": [
+      {
+        "full": "David R. Roberts",
+        "family": "Roberts",
+        "initials": "D.R."
+      },
+      {
+        "full": "Volker Bahn",
+        "family": "Bahn",
+        "initials": "V."
+      },
+      {
+        "full": "Simone Ciuti",
+        "family": "Ciuti",
+        "initials": "S."
+      },
+      {
+        "full": "Mark S. Boyce",
+        "family": "Boyce",
+        "initials": "M.S."
+      },
+      {
+        "full": "Jane Elith",
+        "family": "Elith",
+        "initials": "J."
+      },
+      {
+        "full": "Gurutzeta Guillera‐Arroita",
+        "family": "Guillera‐Arroita",
+        "initials": "G."
+      },
+      {
+        "full": "Severin Hauenstein",
+        "family": "Hauenstein",
+        "initials": "S."
+      },
+      {
+        "full": "José Joaquín Lahoz‐Monfort",
+        "family": "Lahoz‐Monfort",
+        "initials": "J.J."
+      },
+      {
+        "full": "Boris Schröder",
+        "family": "Schröder",
+        "initials": "B."
+      },
+      {
+        "full": "Wilfried Thuiller",
+        "family": "Thuiller",
+        "initials": "W."
+      },
+      {
+        "full": "David I. Warton",
+        "family": "Warton",
+        "initials": "D.I."
+      },
+      {
+        "full": "Brendan Anthony Wintle",
+        "family": "Wintle",
+        "initials": "B.A."
+      },
+      {
+        "full": "Florian Hartig",
+        "family": "Hartig",
+        "initials": "F."
+      },
+      {
+        "full": "Carsten F. Dormann",
+        "family": "Dormann",
+        "initials": "C.F."
+      }
+    ],
+    "cited_by_count": 5939
+  },
+  {
+    "key": "Legendre2013",
+    "doi": "10.1111/ele.12141",
+    "title": "Beta diversity as the variance of community data: dissimilarity coefficients and partitioning",
+    "journal": "Ecology Letters",
+    "year": 2013,
+    "volume": "16",
+    "issue": "8",
+    "pages": "951–963",
+    "authors": [
+      {
+        "full": "Pierre Legendre",
+        "family": "Legendre",
+        "initials": "P."
+      },
+      {
+        "full": "Miquel De Cáceres",
+        "family": "Cáceres",
+        "initials": "M.D."
+      }
+    ],
+    "cited_by_count": 1838
+  }
+]
