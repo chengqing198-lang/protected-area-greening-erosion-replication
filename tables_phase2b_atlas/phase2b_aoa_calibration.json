@@ -1,0 +1,60 @@
+{
+  "method": "Meyer & Pebesma (2021) Methods in Ecology and Evolution (weighted-feature Spatial Block-CV DI)",
+  "n_reference_plots": 132201,
+  "n_weighted_features": 21,
+  "d_bar_mean_pairwise_weighted_dist": 5.939655,
+  "di_cv_q25": 0.078748,
+  "di_cv_median": 0.104614,
+  "di_cv_q75": 0.141287,
+  "di_cv_q90": 0.190159,
+  "di_cv_q95": 0.229089,
+  "di_thresh_q75_plus_1p5_iqr": 0.235096,
+  "cv_training_within_aoa_pct": 95.495,
+  "feature_weights": {
+    "dist_pa_km": 0.19052,
+    "nearest_is_strict_iucn": 0.019962,
+    "tree_cover_pct": 0.06628,
+    "shrub_herb_pct": 0.13956,
+    "cultivated_pct": 0.053696,
+    "urban_pct": 0.019962,
+    "modis_ndvi_mean": 0.229515,
+    "modis_ndvi_max": 0.177775,
+    "modis_ndvi_trend": 0.146848,
+    "modis_lai_trend": 0.180088,
+    "hfp_2020": 0.198884,
+    "delta_hfp_00_20": 0.052933,
+    "ntl_2020": 0.144706,
+    "delta_ntl_00_20": 0.039979,
+    "zabel_crop_exp": 0.073543,
+    "wc_bio1_mat": 1.793266,
+    "wc_bio4_tseas": 3.489855,
+    "wc_bio12_map": 2.461498,
+    "wc_bio15_pseas": 1.492118,
+    "wc_elev_m": 1.941959,
+    "abs_lat": 8.087052
+  },
+  "per_model_aoa": {
+    "sPlotOpen": {
+      "n": 93385,
+      "di_cv_median": 0.10654,
+      "di_cv_q75": 0.14025,
+      "di_thresh_local": 0.22932,
+      "pct_within_global_thresh": 96.77
+    },
+    "PREDICTS": {
+      "n": 23079,
+      "di_cv_median": 0.11772,
+      "di_cv_q75": 0.17203,
+      "di_thresh_local": 0.30404,
+      "pct_within_global_thresh": 87.92
+    },
+    "BioTIME2": {
+      "n": 15737,
+      "di_cv_median": 0.08478,
+      "di_cv_q75": 0.10844,
+      "di_thresh_local": 0.17075,
+      "pct_within_global_thresh": 99.01
+    }
+  },
+  "elapsed_s": 4.37
+}

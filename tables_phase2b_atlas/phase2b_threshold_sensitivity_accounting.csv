@@ -1,0 +1,13 @@
+criterion,area_km2,pct_of_global_0_5km,pct_of_in_aoa_0_5km,pct_of_primary_green_in_aoa
+Primary_Green_GIRI>=0.50,2234021,15.0798,17.9671,18.913
+Primary_Green_GIRI>=0.45,3800911,25.6564,30.5687,32.1782
+Primary_Green_GIRI>=0.55,1311372,8.8518,10.5467,11.102
+Primary_Green_GIRI>=0.60,800418,5.4029,6.4373,6.7763
+StrictCanopyNDVI_GIRI>=0.50,1691866,11.4202,13.6068,14.3232
+MODIS_GreeningOnly_GIRI>=0.50,1835890,12.3924,14.7651,15.5425
+Primary_Green_GIRI2axis>=0.50,4489203,30.3024,36.1043,38.0052
+Primary_Green_Alien>=0.40_AND_Spec>=0.40,3741132,25.2529,30.088,31.6721
+Primary_Green_Alien>=0.50,2983688,20.1401,23.9962,25.2597
+Primary_Green_VerifiedPos_GIRI<0.35,4899701,33.0733,39.4057,41.4805
+Primary_Green_VerifiedPos_GIRI<0.40,6221252,41.9938,50.0343,52.6686
+NonGreen_OvertDegradation_GIRI>=0.50,93982,0.6344,0.7558,0.7956
