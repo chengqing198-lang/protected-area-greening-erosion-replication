@@ -4,7 +4,7 @@
 
 Reproducible econometric, longitudinal `BioTIME 2.0` BACI, Australian `CAPAD` same-polygon collision, global `sPlotOpen` flora, and `1-km` equal-area `30×30` Green-Illusion Risk Index (`GIRI`) scripts, audited Extended Data tables, and `159.20 mm` pure-vector figures for:
 
-> **Wang, C.** (2026). *Satellite greening at protected-area boundaries masks community erosion*. Zenodo Preprint v1.0.0. https://doi.org/10.5281/zenodo.24887507 (Concept DOI: https://doi.org/10.5281/zenodo.24887506)
+> **Wang, C.** (2026). *Satellite greening at protected-area boundaries masks community erosion*. Zenodo Preprint v1.1.0. https://doi.org/10.5281/zenodo.24887507 (Concept DOI: https://doi.org/10.5281/zenodo.24887506)
 
 ## Key Findings
 - **Pressure-gated boundary sign flip (`25,962` PREDICTS sites & `216,027` pairs)**: Outside strict `IUCN Ia–II` reserves, `0–2 km` tree cover (`+10.17 pp`, $P = 3.33 \times 10^{-4}$) and MODIS NDVI (`+0.0475`, $P = 6.00 \times 10^{-5}$) stay positive while unweighted richness flattens (`+0.008`, $P = 0.918$) and primary-habitat specialist share turns negative (`-3.39 pp` at `2–5 km`, $P = 0.0122$). Under high Human Footprint, `0–2 km` specialist Jaccard retention drops `-0.0767` ($P = 4.60 \times 10^{-8}$) via species replacement ($\beta_{\mathrm{sim}} = +0.0849$, $P = 3.53 \times 10^{-4}$).

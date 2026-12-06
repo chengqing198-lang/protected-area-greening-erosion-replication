@@ -1,7 +1,7 @@
 {
   "title": "Satellite greening at protected-area boundaries masks community erosion: replication package",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publication_date": "2026-12-06",
   "creators": [
     {
@@ -26,7 +26,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.24887507",
+      "identifier": "10.5281/zenodo.24891119",
       "relation": "isSupplementTo",
       "resource_type": "publication-preprint",
       "scheme": "doi"
