@@ -1,16 +1,16 @@
 {
   "title": "Satellite greening at protected-area boundaries masks community erosion: replication package",
   "upload_type": "software",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "publication_date": "2026-12-07",
   "creators": [
     {
       "name": "Wang, Chenchen",
       "orcid": "0009-0005-4884-3861",
-      "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
+      "affiliation": "Center for Integrative Conservation, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Mengla, Yunnan 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Mengla, Yunnan 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
     }
   ],
-  "description": "Version 1.2.0 accompanies the hardened preprint on satellite greening and community erosion at protected-area boundaries. It includes five Extended Data tables, six vector figures, and scripts and diagnostics for strictly pre-designation Human Footprint BACI, study-disjoint validation, methodological sensitivity analyses, and unified global 2° strictly out-of-fold area-of-applicability recalibration.",
+  "description": "Version 1.3.0 accompanies the revised preprint 'Satellite greening at protected-area boundaries masks community erosion'. It updates all six 159.20 mm pure-vector Times New Roman figures in sequential manuscript order (including refined Australian CAPAD n = 3,311–3,314 sample annotations), harmonizes Extended Data Tables 1 and 5 and the verified 47-reference bibliography with the revised manuscript, and preserves full offline cryptographic verification across all empirical accounting, strictly pre-designation Human Footprint BACI, study-disjoint validation, methodological robustness, and unified global 2° strictly out-of-fold area-of-applicability recalibration outputs.",
   "access_right": "open",
   "license": "MIT",
   "keywords": [
@@ -26,7 +26,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.24915920",
+      "identifier": "10.5281/zenodo.24887506",
       "relation": "isSupplementTo",
       "resource_type": "publication-preprint",
       "scheme": "doi"

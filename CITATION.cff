@@ -1,13 +1,21 @@
 cff-version: 1.2.0
 message: "Please cite this software and the accompanying study when using the protected-area boundary spillover models, Kunming-Montreal Target 3 risk accounting tables, or pure-vector figures."
-title: "Satellite greening at protected-area boundaries masks community erosion: replication package"
+title: "Satellite greening at protected-area boundaries masks community erosion"
 type: software
 authors:
   - family-names: Wang
     given-names: Chenchen
     orcid: "https://orcid.org/0009-0005-4884-3861"
     email: "wangchengzhi22@mails.ucas.ac.cn"
-version: "1.2.0"
+    affiliation: "Center for Integrative Conservation, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Mengla, Yunnan 666303, China"
+version: "1.3.0"
 date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/chengqing198-lang/protected-area-greening-erosion-replication"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24888169"
+    description: "Concept DOI for the replication package on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.24887506"
+    description: "Concept DOI for the accompanying Zenodo preprint"
