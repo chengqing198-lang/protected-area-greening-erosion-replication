@@ -1,4 +1,4 @@
-iso3,name,perim_0_5km_total_km2,in_aoa_pct,high_risk_green_illusion_km2,high_illusion_pct_of_green_in_aoa,verified_positive_spillover_km2,mean_giri_in_aoa
+iso3,name,perim_0_5km_total_km2,in_aoa_pct,high_risk_green_illusion_km2,high_illusion_pct_of_green_in_aoa,low_risk_green_km2,mean_giri_in_aoa
 USA,United States of America,2214831,95.1305,984860,48.5218,123909,0.512257
 RUS,Russia,1352721,72.9391,356559,37.3006,135217,0.467513
 CAN,Canada,1246765,89.8671,278185,25.3363,267923,0.425384

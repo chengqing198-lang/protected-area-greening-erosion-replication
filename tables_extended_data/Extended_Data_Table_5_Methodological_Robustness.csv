@@ -1,0 +1,11 @@
+Diagnostic Domain,Sensitivity Test,Primary Estimate,Sensitivity / Counterfactual Result,Implication
+Remote-sensing provenance,Audit of all satellite and environmental predictor layers,"Standard MODIS, EarthEnv, HFP & NTL layers",Zero learned satellite-embedding predictors used,Unaffected by post-2021 embedding sensor shifts
+PREDICTS strict IUCN,Date-provable vs class-specific strict IUCN (2–5 km),Spec. −3.39 pp (P = 0.012); NDVI +0.043,"Spec. −3.81 pp [−7.76, +0.15]; NDVI +0.008",Specialist deficit stable; NDVI partly undated
+PREDICTS pair retention,Unstratified 0–2 km pairs (all HFP pooled),High HFP Spec. −0.0767 (P = 4.6e−8),Unstratified Spec. −0.0438 (P = 0.027); BC −0.0157,Specialist loss holds before HFP split
+BioTIME 2.0 BACI timing,Unconditional & pre-2000 baseline HFP (desig. > 2000),Any High 2020 HFP: −0.0399 (P = 0.042),Any All −0.0333 (P = 0.042); Pre-2000 High −0.0411 (P = 0.0037),Survives zero post-treatment conditioning
+sPlotOpen flora hygiene,Deduplication check & M2a excluding 134 uncovered plots,"M2a 2° AUC = 0.8608 (n = 93,385)","4,187 plots deduped; M2a excl. 134 AUC = 0.8590",Species shares clean; M2a invariant (−0.0018)
+Atlas dual denominators,Both conditional shares inside validated AOA (12.43 M km²),95.96% of high-risk edges appear green,18.91% of green AOA high-risk (95.00% bg. green),Dual denominators separate masking from prevalence
+Fixed-distance governance,Strict Ia–II vs Multiple-Use within identical ring,Cross-ring 0–2 Strict vs 2–5 Multi: +9.93 pp,0–2 km: +6.82 pp (48.77 vs 41.95%); 2–5 km: +5.69 pp,Governance advantage holds at fixed distance
+Reduced-predictor atlas,"120 models removing HFP, NTL, MODIS, land cover & crops",95.96% green|high; +9.93 pp strict-near,95.96% (+0.002 pp); +8.94 pp (−0.99 pp); AUC 0.70–0.88,Atlas robust to removing contemporary layers
+Unified-fold strict AOA,"0/1,482 fold conflicts; fold-isolated scaling & mean dist.",DI ≤ 0.2351 (83.93% AOA; 2.23 M km²),DI ≤ 0.2448 (85.88% AOA; 2.25 M; 95.93%),Published cutoff conservative; shares shift ≤ 0.3 pp
+Occupancy catalogue & CV,Train-fold occupancy freeze & study/DB-disjoint CV,2° CV AUC: 0.881 / 0.861 / 0.770 / 0.699,25.75% freeze flip; Study CV: 0.651 / 0.731 / 0.776 / 0.428,M3 protocol-bound; 2-axis flora+multi = 4.49 M km²

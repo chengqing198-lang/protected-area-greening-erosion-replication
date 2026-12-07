@@ -6,9 +6,13 @@ PREDICTS (Strict IUCN Ia–II),LOSO specialist share,2–5 km vs >25 km,-0.0339,
 PREDICTS (All Pre-Sampling),Human Footprint (0–50),0–2 km vs Interior,+2.666,0.442,2.73e-9,"25,806 (657)"
 PREDICTS (Plantation Edges),MODIS NDVI / Primary affinity,0–5 km vs >25 / Int.,+0.0612 / -0.0639,0.0311 / 0.0308,0.0499 / 0.0385,"13,194 / 10,220"
 PREDICTS Pairs (Low HFP),Bray–Curtis retention,0–2 km vs >25 km,+0.0537,0.0241,0.0274,"88,215 (136)"
+PREDICTS Pairs (Unstratified),Specialist / Bray–Curtis sim.,0–2 km vs >25 km,-0.0438 / -0.0157,0.0197 / 0.0229,0.0271 / 0.493,"192,201 / 175,929"
 PREDICTS Pairs (High HFP),Bray–Curtis / Baselga β_sim,0–2 km vs >25 km,-0.0460 / +0.0849,0.0129 / 0.0234,4.75e-4 / 3.53e-4,"86,705 / 91,875"
 PREDICTS Pairs (High HFP),Specialist vs Generalist Jaccard,0–2 km vs >25 km,-0.0767 / -0.0279,0.0134 / 0.0209,4.60e-8 / 0.185,"87,264 / 77,452"
 sPlotOpen Pilot (Dated),SLA / LDMC / Height (s.d.),0–2 km vs Interior,+0.145 / -0.168 / -0.129,0.070 / 0.055 / 0.041,0.043 / 0.003 / 0.002,"7,203 (47)"
+BioTIME 2.0 BACI (Any-Edge All),Jaccard / Log richness,Post vs Pre (TWFE),-0.0333 / +0.0391,0.0150 / 0.0163,0.0416 / 0.0292,"1,013 tr. (17 id.)"
+BioTIME 2.0 BACI (Pre-2000 High HFP),Jaccard / Log richness (Any),Post vs Pre (desig>2000),-0.0411 / +0.0448,0.0096 / 0.0065,0.0037 / 2.39e-4,481 tr. (8 id.)
+BioTIME 2.0 BACI (Clean-Edge All),Jaccard / Log richness,Post vs Pre (TWFE),-0.0141 / +0.0582,0.0130 / 0.0248,0.296 / 0.0344,540 tr. (15 id.)
 BioTIME 2.0 (Greening High HFP),β_sim slope (/dec),0–2 / 2–5 km vs Int.,+0.0323 / +0.0394,0.0084 / 0.0074,3.59e-4 / 3.45e-6,"8,677 (139)"
 BioTIME 2.0 (Greening High HFP),Jaccard retention (/dec),0–2 / 2–5 km vs Int.,-0.0531 / -0.0637,0.0128 / 0.0102,6.98e-5 / 1.39e-7,"8,677 (139)"
 BioTIME 2.0 (Low HFP),Log abundance slope (/dec),0–2 km vs >25 km,+0.0849,0.0300,0.0068,"9,820 (178)"

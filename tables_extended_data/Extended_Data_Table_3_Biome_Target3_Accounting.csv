@@ -1,4 +1,4 @@
-biome_name,perim_0_5km_total_km2,in_aoa_pct,high_risk_green_illusion_km2,high_illusion_pct_of_green_in_aoa,moderate_risk_green_edge_km2,verified_positive_spillover_km2,outside_aoa_km2,mean_giri_in_aoa
+biome_name,perim_0_5km_total_km2,in_aoa_pct,high_risk_green_illusion_km2,high_illusion_pct_of_green_in_aoa,moderate_risk_green_edge_km2,low_risk_green_km2,outside_aoa_km2,mean_giri_in_aoa
 GLOBAL_TERRESTRIAL_0_5KM_TOTAL,14814679,83.9301,2234021,18.913,4678346,4899701,2380698,0.369424
 Temperate Broadleaf & Mixed Forests,3565054,96.4087,733316,21.5085,2302025,374079,128031,0.444664
 "Temperate Grasslands, Savannas & Shrublands",1397026,93.8386,597708,48.0883,630324,14906,86077,0.504769
