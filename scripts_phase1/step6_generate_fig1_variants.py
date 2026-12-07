@@ -1,6 +1,7 @@
 """Step 6: Multi-Variant Publication Figure Tournament (journal-figure-craft + STYLE_PROVENANCE.md).
 Polished zero-overlap, zero-clipping 159.2 mm (451.276 pt) pure vector PDF (pdf.fonttype=42, 0 bitmaps)
 + 600 DPI RGB PNG previews across 3 genuinely distinct publication-native visual variants (A, B, C)."""
+import os
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -9,7 +10,7 @@ import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
 import pymupdf
 
-ROOT = Path(r"D:\汇报展示\paper9_protected_area_spillover_homogenization")
+ROOT = Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1])
 RES = ROOT / "results_verified"
 CAND = ROOT / "figure_candidates"
 CAND.mkdir(exist_ok=True)

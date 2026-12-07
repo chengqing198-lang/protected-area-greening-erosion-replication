@@ -22,7 +22,7 @@ from threadpoolctl import threadpool_limits
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA, OUT = ROOT / "data_processed", ROOT / "results_verified"
-NDVI = Path("E:/biodiversity_open_cache/paper9/modis_ndvi_level")
+NDVI = (Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache") / 'modis_ndvi_level')
 RINGS = ["Interior", "0-2 km", "2-5 km", "5-10 km", "10-25 km", ">25 km"]
 DIST = {"pre": "dist_pa_pre_km", "pre_or_unk": "dist_pa_pre_or_unk_km"}
 TREE, VEG, ND, RICH, AB = ("earthenv_tree_cover_pct", "earthenv_nat_veg_pct",

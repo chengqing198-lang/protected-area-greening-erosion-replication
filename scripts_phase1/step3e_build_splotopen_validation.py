@@ -31,10 +31,10 @@ from shapely.geometry import shape
 
 warnings.filterwarnings("ignore")
 
-CACHE = r"E:\biodiversity_open_cache\paper9"
+CACHE = str(Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache"))
 SPLOT_DIR = os.path.join(CACHE, "splotopen", "unpacked")
 WDPA_DIR = os.path.join(CACHE, "wdpa_predicts_cells")
-PROJ = r"D:\汇报展示\paper9_protected_area_spillover_homogenization"
+PROJ = str(Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]))
 OUT_PARQUET = os.path.join(PROJ, "data_processed", "splotopen_validation_panel.parquet")
 
 

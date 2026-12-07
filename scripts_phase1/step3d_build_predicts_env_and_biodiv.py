@@ -19,7 +19,7 @@ import zipfile
 import zlib
 
 PROJECT = Path(__file__).resolve().parents[1]
-CACHE = Path("E:/biodiversity_open_cache/paper9")
+CACHE = Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache")
 OUT = PROJECT / "data_processed"
 YEARS = (2000, 2005, 2010, 2015, 2020)
 

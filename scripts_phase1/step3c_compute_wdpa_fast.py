@@ -5,6 +5,7 @@ import concurrent.futures
 import gzip
 import json
 import os
+from pathlib import Path
 import time
 import warnings
 
@@ -17,9 +18,9 @@ from shapely.geometry import Point, shape
 
 warnings.filterwarnings("ignore")
 
-CACHE = r"E:\biodiversity_open_cache\paper9"
+CACHE = str(Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache"))
 WDPA_DIR = os.path.join(CACHE, "wdpa_predicts_cells")
-PROJ = r"D:\汇报展示\paper9_protected_area_spillover_homogenization"
+PROJ = str(Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]))
 OUT_PARQUET = os.path.join(PROJ, "data_processed", "predicts_wdpa_distances.parquet")
 os.makedirs(os.path.dirname(OUT_PARQUET), exist_ok=True)
 
