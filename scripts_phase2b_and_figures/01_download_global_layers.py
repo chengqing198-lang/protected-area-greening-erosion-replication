@@ -3,8 +3,8 @@ Phase 2B Step 1: Download official open-license global vector & climate layers
 with resume, multi-range concurrency for large archives, and SHA-256 provenance.
 
 Outputs saved strictly under:
-  - Raw archives: E:\biodiversity_open_cache\paper9\phase2b\
-  - Provenance JSON: D:\汇报展示\paper9_protected_area_spillover_homogenization\phase2b_global_30x30_risk_atlas\data_processed\global_layers_provenance.json
+  - Raw archives: the configured data cache / phase2b\
+  - Provenance JSON: the configured project root / phase2b_global_30x30_risk_atlas\data_processed\global_layers_provenance.json
 """
 import hashlib
 import json
@@ -15,11 +15,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 import requests
 
-CACHE_ROOT = Path(r"E:\biodiversity_open_cache\paper9\phase2b")
-OUT_PROV = Path(
-    r"D:\汇报展示\paper9_protected_area_spillover_homogenization"
-    r"\phase2b_global_30x30_risk_atlas\data_processed\global_layers_provenance.json"
-)
+CACHE_ROOT = (Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache") / 'phase2b')
+OUT_PROV = (Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]) / 'phase2b_global_30x30_risk_atlas/data_processed/global_layers_provenance.json')
 
 DOWNLOADS = [
     {

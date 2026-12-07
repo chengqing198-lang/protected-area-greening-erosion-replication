@@ -17,6 +17,7 @@ Cartographic Upgrade Applied to ALL 4 Map-Bearing Figures (Fig 1, Fig 3, Fig 5, 
   - Strict isolation: writes ONLY under figure_gallery_user_selection_v3/final_locked_v3/ (0 upstream mutations)
   - Exact 159.20 mm (451.276 pt), 0 bitmaps, genuine embedded Arial TrueType (pdf.fonttype = 42).
 """
+import os
 import json
 import shutil
 import sys
@@ -33,7 +34,7 @@ import pyproj
 from matplotlib.collections import LineCollection, PolyCollection
 from matplotlib.lines import Line2D
 
-GALLERY_DIR = Path(r"D:\汇报展示\paper9_protected_area_spillover_homogenization\figure_gallery_user_selection_v3")
+GALLERY_DIR = (Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]) / 'figure_gallery_user_selection_v3')
 sys.path.insert(0, str(GALLERY_DIR))
 
 from v3_gallery_common import (

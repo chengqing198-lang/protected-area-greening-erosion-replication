@@ -2,7 +2,7 @@
 for the 18-figure User Selection Gallery (figure_gallery_user_selection_v3).
 
 Strict rules:
-  - Writes ONLY under D:\汇报展示\paper9_protected_area_spillover_homogenization\figure_gallery_user_selection_v3\
+  - Writes ONLY under the configured project root / figure_gallery_user_selection_v3\
   - READ-ONLY access to frozen Phase 1, Phase 2A, Phase 2B data (0 mutations, 0 numerical drift)
   - Exact print width: 159.20 mm (451.276 pt), pdf.fonttype=42, genuine Arial TrueType, 0 bitmaps
   - Objective technical verification ONLY (zero aesthetic scoring, zero winner selection)
@@ -30,7 +30,7 @@ import pymupdf as fitz
 from matplotlib.collections import LineCollection, PolyCollection
 from matplotlib.path import Path as MplPath
 
-ROOT = Path(r"D:\汇报展示\paper9_protected_area_spillover_homogenization")
+ROOT = Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1])
 P1_RES = ROOT / "results_verified"
 P2A_ROOT = ROOT / "phase2a_longitudinal_baci_and_capad"
 P2A_RES = P2A_ROOT / "results"
@@ -43,15 +43,9 @@ OUT_DIR = ROOT / "figure_gallery_user_selection_v3"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 V2_SRC_DIR = ROOT / "phase3_nature_manuscript" / "figures_nature_art_v2"
 
-NE_LAND_110M = Path(
-    r"E:\biodiversity_open_cache\paper9\phase2b\natural_earth\ne_110m_land\ne_110m_land.shp"
-)
-NE_COUNTRIES_50M = Path(
-    r"E:\biodiversity_open_cache\paper9\phase2b\natural_earth\ne_50m_admin_0_countries\ne_50m_admin_0_countries.shp"
-)
-CAPAD_SHP = Path(
-    r"E:\biodiversity_open_cache\paper9\phase2a\cumming_capad\unpacked\CAPAD2020_buff10cmAEE_env_est.shp"
-)
+NE_LAND_110M = (Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache") / 'phase2b/natural_earth/ne_110m_land/ne_110m_land.shp')
+NE_COUNTRIES_50M = (Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache") / 'phase2b/natural_earth/ne_50m_admin_0_countries/ne_50m_admin_0_countries.shp')
+CAPAD_SHP = (Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache") / 'phase2a/cumming_capad/unpacked/CAPAD2020_buff10cmAEE_env_est.shp')
 
 WIDTH_MM = 159.20
 WIDTH_IN = WIDTH_MM / 25.4  # Exact 451.276 pt

@@ -42,12 +42,12 @@ from scipy.ndimage import distance_transform_edt
 gdal.UseExceptions()
 gdal.SetConfigOption("GDAL_CACHEMAX", "512")
 
-CACHE = Path(r"E:\biodiversity_open_cache\paper9")
+CACHE = Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache")
 P2B_CACHE = CACHE / "phase2b"
 STACK_DIR = P2B_CACHE / "mollweide_1km"
 WDPA_ROOT = P2B_CACHE / "wdpa_global/WDPA_Dec2026_Public_shp"
 
-P9_ROOT = Path(r"D:\汇报展示\paper9_protected_area_spillover_homogenization")
+P9_ROOT = Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1])
 P2A_DATA = P9_ROOT / "phase2a_longitudinal_baci_and_capad/data_processed"
 P2B_DATA = P9_ROOT / "phase2b_global_30x30_risk_atlas/data_processed"
 P2B_DATA.mkdir(parents=True, exist_ok=True)

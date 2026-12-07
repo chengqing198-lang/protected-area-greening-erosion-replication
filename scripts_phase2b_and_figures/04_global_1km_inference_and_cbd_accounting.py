@@ -44,16 +44,13 @@ warnings.filterwarnings("ignore")
 gdal.UseExceptions()
 gdal.SetConfigOption("GDAL_CACHEMAX", "512")
 
-CACHE_P2B = Path(r"E:\biodiversity_open_cache\paper9\phase2b")
+CACHE_P2B = (Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache") / 'phase2b')
 STACK_DIR = CACHE_P2B / "mollweide_1km"
 MODEL_DIR = CACHE_P2B / "models"
 ATLAS_DIR = CACHE_P2B / "atlas_1km"
 ATLAS_DIR.mkdir(parents=True, exist_ok=True)
 
-P2B_ROOT = Path(
-    r"D:\汇报展示\paper9_protected_area_spillover_homogenization"
-    r"\phase2b_global_30x30_risk_atlas"
-)
+P2B_ROOT = (Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]) / 'phase2b_global_30x30_risk_atlas')
 DATA_DIR = P2B_ROOT / "data_processed"
 RES_DIR = P2B_ROOT / "results"
 RES_DIR.mkdir(parents=True, exist_ok=True)
@@ -302,7 +299,7 @@ def main():
         m_g = in_aoa & app_green
         cls[m_g & (giri >= GIRI_HIGH)] = 1  # High-Risk Green-Illusion
         cls[m_g & (giri >= GIRI_LOW) & (giri < GIRI_HIGH)] = 2  # Moderate-Risk Green Edge
-        cls[m_g & (giri < GIRI_LOW)] = 3  # Verified Positive-Spillover
+        cls[m_g & (giri < GIRI_LOW)] = 3  # Low-risk green
         cls[in_aoa & (~app_green)] = 4  # Non-Green / Arid or Overtly Degraded
 
         # Sensitivity accumulators

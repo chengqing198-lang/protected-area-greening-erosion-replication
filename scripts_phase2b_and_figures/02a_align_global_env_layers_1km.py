@@ -30,15 +30,12 @@ from osgeo import gdal, ogr, osr
 gdal.UseExceptions()
 gdal.SetConfigOption("GDAL_CACHEMAX", "512")
 
-CACHE = Path(r"E:\biodiversity_open_cache\paper9")
+CACHE = Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache")
 P2B_CACHE = CACHE / "phase2b"
 OUT_STACK = P2B_CACHE / "mollweide_1km"
 OUT_STACK.mkdir(parents=True, exist_ok=True)
 
-P2B_PROJ = Path(
-    r"D:\汇报展示\paper9_protected_area_spillover_homogenization"
-    r"\phase2b_global_30x30_risk_atlas"
-)
+P2B_PROJ = (Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]) / 'phase2b_global_30x30_risk_atlas')
 OUT_DATA = P2B_PROJ / "data_processed"
 OUT_DATA.mkdir(parents=True, exist_ok=True)
 

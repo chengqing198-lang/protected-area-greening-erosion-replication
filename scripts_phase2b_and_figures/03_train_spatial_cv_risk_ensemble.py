@@ -44,13 +44,10 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 warnings.filterwarnings("ignore")
 
-P2B_ROOT = Path(
-    r"D:\汇报展示\paper9_protected_area_spillover_homogenization"
-    r"\phase2b_global_30x30_risk_atlas"
-)
+P2B_ROOT = (Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]) / 'phase2b_global_30x30_risk_atlas')
 DATA_DIR = P2B_ROOT / "data_processed"
 RES_DIR = P2B_ROOT / "results"
-MODEL_DIR = Path(r"E:\biodiversity_open_cache\paper9\phase2b\models")
+MODEL_DIR = (Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache") / 'phase2b/models')
 RES_DIR.mkdir(parents=True, exist_ok=True)
 MODEL_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -302,7 +299,7 @@ def run_spatial_cv_model(name: str, df: pd.DataFrame, id_col: str, y_col: str, l
             + mm.predict_proba(X[te])[:, 1]
         ) / 3.0
 
-    # Save OOF predictions for independent read-only Codex audit
+    # Save OOF predictions for independent read-only audit
     oof_df = pd.DataFrame({
         "id": df[id_col].astype(str).to_numpy(),
         "lon": lon.astype(np.float32),
