@@ -118,67 +118,67 @@
   ],
   "output_hashes": {
     "phase2b_spatial_block_cv_metrics.csv": {
-      "path": "D:\\\u6c47\u62a5\u5c55\u793a\\paper9_protected_area_spillover_homogenization\\phase2b_global_30x30_risk_atlas\\results\\phase2b_spatial_block_cv_metrics.csv",
+      "path": "phase2b_global_30x30_risk_atlas/results/phase2b_spatial_block_cv_metrics.csv",
       "size_bytes": 3842,
       "sha256": "f3f05c98cbea3b2744541a1cf3e85a000a8c7dcf83b0d5a06e1ad438f94872a4"
     },
     "phase2b_feature_importance.csv": {
-      "path": "D:\\\u6c47\u62a5\u5c55\u793a\\paper9_protected_area_spillover_homogenization\\phase2b_global_30x30_risk_atlas\\results\\phase2b_feature_importance.csv",
+      "path": "phase2b_global_30x30_risk_atlas/results/phase2b_feature_importance.csv",
       "size_bytes": 6580,
       "sha256": "773b95208857e173a4283df0ce54bfc0a8e3c0db90aaac8d39a635bb68af7b8f"
     },
     "phase2b_calibration_curves.csv": {
-      "path": "D:\\\u6c47\u62a5\u5c55\u793a\\paper9_protected_area_spillover_homogenization\\phase2b_global_30x30_risk_atlas\\results\\phase2b_calibration_curves.csv",
+      "path": "phase2b_global_30x30_risk_atlas/results/phase2b_calibration_curves.csv",
       "size_bytes": 2032,
       "sha256": "abd419702476b1bda775cdaeb0428fd3f0c304560ab353efbcd29a7c68c9b417"
     },
     "phase2b_aoa_calibration.json": {
-      "path": "D:\\\u6c47\u62a5\u5c55\u793a\\paper9_protected_area_spillover_homogenization\\phase2b_global_30x30_risk_atlas\\results\\phase2b_aoa_calibration.json",
+      "path": "phase2b_global_30x30_risk_atlas/results/phase2b_aoa_calibration.json",
       "size_bytes": 1736,
       "sha256": "b37153b75dfb63e819bd39889b8cf63eeef3c25be7f8ad46f40181cfddd141f4"
     },
     "phase2b_cbd_target3_biome_accounting.csv": {
-      "path": "D:\\\u6c47\u62a5\u5c55\u793a\\paper9_protected_area_spillover_homogenization\\phase2b_global_30x30_risk_atlas\\results\\phase2b_cbd_target3_biome_accounting.csv",
+      "path": "phase2b_global_30x30_risk_atlas/results/phase2b_cbd_target3_biome_accounting.csv",
       "size_bytes": 3575,
       "sha256": "5dd86d75f4529be79f3832a1f481bd31c49d3e781be331e64ae46cdc48ea51d0"
     },
     "phase2b_cbd_target3_country_accounting.csv": {
-      "path": "D:\\\u6c47\u62a5\u5c55\u793a\\paper9_protected_area_spillover_homogenization\\phase2b_global_30x30_risk_atlas\\results\\phase2b_cbd_target3_country_accounting.csv",
+      "path": "phase2b_global_30x30_risk_atlas/results/phase2b_cbd_target3_country_accounting.csv",
       "size_bytes": 40041,
       "sha256": "0c2c68f90e330599628d32c2c82b0e5298541717ce92d12c9a5ab7bfde3f20c4"
     },
     "phase2b_cbd_target3_iucn_ring_accounting.csv": {
-      "path": "D:\\\u6c47\u62a5\u5c55\u793a\\paper9_protected_area_spillover_homogenization\\phase2b_global_30x30_risk_atlas\\results\\phase2b_cbd_target3_iucn_ring_accounting.csv",
+      "path": "phase2b_global_30x30_risk_atlas/results/phase2b_cbd_target3_iucn_ring_accounting.csv",
       "size_bytes": 1219,
       "sha256": "c3410a0dda7f2071c365f45bb7cf33ae8a6f7cf8adac6a4c9661fe14f96c9db2"
     },
     "phase2b_threshold_sensitivity_accounting.csv": {
-      "path": "D:\\\u6c47\u62a5\u5c55\u793a\\paper9_protected_area_spillover_homogenization\\phase2b_global_30x30_risk_atlas\\results\\phase2b_threshold_sensitivity_accounting.csv",
+      "path": "phase2b_global_30x30_risk_atlas/results/phase2b_threshold_sensitivity_accounting.csv",
       "size_bytes": 835,
       "sha256": "b658d3705b666e80a6df5bf89fc1f7898733f432868a57a35401b5601c2b2b45"
     },
     "global_30x30_risk_0p5deg_summary.parquet": {
-      "path": "D:\\\u6c47\u62a5\u5c55\u793a\\paper9_protected_area_spillover_homogenization\\phase2b_global_30x30_risk_atlas\\data_processed\\global_30x30_risk_0p5deg_summary.parquet",
+      "path": "phase2b_global_30x30_risk_atlas/data_processed/global_30x30_risk_0p5deg_summary.parquet",
       "size_bytes": 2392347,
       "sha256": "0c5420fac156189d148f062e6bd325d79681cae7fda4820c2447e59acd876eaf"
     },
     "Global_1km_30x30_GIRI_Mean.tif": {
-      "path": "E:\\biodiversity_open_cache\\paper9\\phase2b\\atlas_1km\\Global_1km_30x30_GIRI_Mean.tif",
+      "path": "data_cache/phase2b/atlas_1km/Global_1km_30x30_GIRI_Mean.tif",
       "size_bytes": 80410290,
       "sha256": "61e5d1ef7c8a36ecc1a6b9be3471911243bcc9cc3e4f0c72178f7b7fca319835"
     },
     "Global_1km_30x30_GIRI_Uncertainty_SD.tif": {
-      "path": "E:\\biodiversity_open_cache\\paper9\\phase2b\\atlas_1km\\Global_1km_30x30_GIRI_Uncertainty_SD.tif",
+      "path": "data_cache/phase2b/atlas_1km/Global_1km_30x30_GIRI_Uncertainty_SD.tif",
       "size_bytes": 82014672,
       "sha256": "a7ed4a093c85e0b569344e4b3fc7a25c334aa54b0eafc3643057e2469540c54c"
     },
     "Global_1km_30x30_AOA_Mask.tif": {
-      "path": "E:\\biodiversity_open_cache\\paper9\\phase2b\\atlas_1km\\Global_1km_30x30_AOA_Mask.tif",
+      "path": "data_cache/phase2b/atlas_1km/Global_1km_30x30_AOA_Mask.tif",
       "size_bytes": 5290237,
       "sha256": "6185b12f5483f079ea330be35835137532dc12200881a86d3732d924e81ca447"
     },
     "Global_1km_30x30_Policy_Class.tif": {
-      "path": "E:\\biodiversity_open_cache\\paper9\\phase2b\\atlas_1km\\Global_1km_30x30_Policy_Class.tif",
+      "path": "data_cache/phase2b/atlas_1km/Global_1km_30x30_Policy_Class.tif",
       "size_bytes": 6003272,
       "sha256": "5fcb7180f6ff45aa676413e0580c83a10e5b9f01212acdc1a89ea75cf4d11387"
     }
