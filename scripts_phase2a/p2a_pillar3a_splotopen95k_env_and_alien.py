@@ -1,7 +1,7 @@
 """Phase 2A Pillar 3A: Build Global 95,104-Plot sPlotOpen Biodiversity, Country-Matched GloNAF 2024
 Alien Plant Share, TRY Functional Traits, and Environmental Raster Panel.
 
-Strictly read-only on E:\\biodiversity_open_cache\\paper9\\.
+Strictly read-only on the configured data cache / .
 Writes ONLY inside phase2a_longitudinal_baci_and_capad\\data_processed\\.
 """
 import os
@@ -32,10 +32,10 @@ from pyproj import Transformer
 
 warnings.filterwarnings("ignore")
 
-CACHE = Path(r"E:\biodiversity_open_cache\paper9")
+CACHE = Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache")
 SPLOT_DIR = CACHE / "splotopen" / "unpacked"
 ALIEN_DIR = CACHE / "phase2a" / "alien_flora"
-OUT_DIR = Path(r"D:\汇报展示\paper9_protected_area_spillover_homogenization\phase2a_longitudinal_baci_and_capad\data_processed")
+OUT_DIR = (Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]) / 'phase2a_longitudinal_baci_and_capad/data_processed')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

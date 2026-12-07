@@ -1,7 +1,7 @@
 """Phase 2A Pillar 1A: Build BioTIME 2.0 Terrestrial Longitudinal Plot-Year Biodiversity,
 Baseline Turnover (t0 -> t), PA-Blind Range-Size Rarity (RSR), and Environmental Raster Panel.
 
-Strictly read-only on E:\\biodiversity_open_cache\\paper9\\.
+Strictly read-only on the configured data cache / .
 Writes ONLY inside phase2a_longitudinal_baci_and_capad\\data_processed\\.
 """
 import os
@@ -31,9 +31,9 @@ from pyproj import Transformer
 
 warnings.filterwarnings("ignore")
 
-CACHE = Path(r"E:\biodiversity_open_cache\paper9")
+CACHE = Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache")
 BT_PARQUET = CACHE / "phase2a" / "biotime2_terrestrial.parquet"
-OUT_DIR = Path(r"D:\汇报展示\paper9_protected_area_spillover_homogenization\phase2a_longitudinal_baci_and_capad\data_processed")
+OUT_DIR = (Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]) / 'phase2a_longitudinal_baci_and_capad/data_processed')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

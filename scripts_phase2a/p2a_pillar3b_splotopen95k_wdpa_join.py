@@ -1,7 +1,7 @@
 """Phase 2A Pillar 3B: 16-Core Vectorized STRtree Local-AEQD WDPA Join for ALL 95,104 Global sPlotOpen Plots.
 
 Reads WDPA cells from BOTH Phase 1 (wdpa_predicts_cells) and Phase 2A (phase2a/wdpa_extra_cells).
-Strictly read-only on E:\\biodiversity_open_cache\\paper9\\.
+Strictly read-only on the configured data cache / .
 Writes ONLY inside phase2a_longitudinal_baci_and_capad\\data_processed\\.
 """
 import concurrent.futures
@@ -30,10 +30,10 @@ from shapely.geometry import shape
 
 warnings.filterwarnings("ignore")
 
-CACHE = Path(r"E:\biodiversity_open_cache\paper9")
+CACHE = Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache")
 WDPA_DIR_P1 = CACHE / "wdpa_predicts_cells"
 WDPA_DIR_P2 = CACHE / "phase2a" / "wdpa_extra_cells"
-DATA_DIR = Path(r"D:\汇报展示\paper9_protected_area_spillover_homogenization\phase2a_longitudinal_baci_and_capad\data_processed")
+DATA_DIR = (Path(os.environ.get('LINE9_PROJECT_ROOT') or Path(__file__).resolve().parents[1]) / 'phase2a_longitudinal_baci_and_capad/data_processed')
 
 STRICT_IUCN = ("Ia", "Ib", "II")
 MULTI_IUCN = ("III", "IV", "V", "VI")

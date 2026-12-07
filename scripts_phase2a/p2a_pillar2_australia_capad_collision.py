@@ -27,7 +27,7 @@ from scipy.sparse import csr_matrix
 from threadpoolctl import threadpool_limits
 
 ROOT = Path(__file__).resolve().parents[1]
-CACHE = Path(r"E:\biodiversity_open_cache\paper9")
+CACHE = Path(os.environ.get('LINE9_DATA_CACHE') or Path(__file__).resolve().parents[1] / "data_cache")
 CAP = CACHE / "phase2a/cumming_capad/unpacked"
 ALIEN = CACHE / "phase2a/alien_flora"
 SP = CACHE / "splotopen/unpacked"
