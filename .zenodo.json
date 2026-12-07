@@ -1,8 +1,8 @@
 {
   "title": "Satellite greening at protected-area boundaries masks community erosion: replication package",
   "upload_type": "software",
-  "version": "1.1.0",
-  "publication_date": "2026-12-06",
+  "version": "1.2.0",
+  "publication_date": "2026-12-07",
   "creators": [
     {
       "name": "Wang, Chenchen",
@@ -10,7 +10,7 @@
       "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
     }
   ],
-  "description": "Reproducible econometric, longitudinal BACI, CAPAD same-polygon collision, global 1-km 30x30 Green-Illusion Risk Index (GIRI) ensemble scripts, Extended Data accounting tables, and 159.20 mm pure-vector figures for Satellite greening at protected-area boundaries masks community erosion.",
+  "description": "Version 1.2.0 accompanies the hardened preprint on satellite greening and community erosion at protected-area boundaries. It includes five Extended Data tables, six vector figures, and scripts and diagnostics for strictly pre-designation Human Footprint BACI, study-disjoint validation, methodological sensitivity analyses, and unified global 2° strictly out-of-fold area-of-applicability recalibration.",
   "access_right": "open",
   "license": "MIT",
   "keywords": [
@@ -26,7 +26,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.24891119",
+      "identifier": "10.5281/zenodo.24915920",
       "relation": "isSupplementTo",
       "resource_type": "publication-preprint",
       "scheme": "doi"

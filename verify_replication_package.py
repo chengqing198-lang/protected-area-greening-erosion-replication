@@ -13,6 +13,15 @@ def sha256_file(p: Path) -> str:
 
 def main() -> None:
     manifest = json.loads((ROOT / "SHA256SUMS.json").read_text(encoding="utf-8"))
+    required = {
+        "tables_extended_data/Extended_Data_Table_5_Methodological_Robustness.csv",
+        "tables_v1_2_hardening/v1_2_hardening_diagnostics.json",
+    }
+    actual = {p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
+              if p.is_file() and p.name != "SHA256SUMS.json" and ".git" not in p.relative_to(ROOT).parts}
+    if set(manifest) != actual or not required <= actual:
+        raise ValueError(f"Manifest coverage mismatch: {sorted(set(manifest) ^ actual)}; "
+                         f"missing required files: {sorted(required - actual)}")
     for rel, expected in manifest.items():
         p = ROOT / rel
         assert p.exists(), f"Missing {rel}"
@@ -31,7 +40,9 @@ def main() -> None:
 
     try:
         import pymupdf
-        for pdf_file in sorted((ROOT / "figures").glob("*.pdf")):
+        figures = sorted((ROOT / "figures").glob("*.pdf"))
+        assert len(figures) == 6
+        for pdf_file in figures:
             with pymupdf.open(pdf_file) as doc:
                 assert len(doc) == 1 and len(doc[0].get_images()) == 0
                 assert abs(doc[0].rect.width - 451.276) < 0.6
