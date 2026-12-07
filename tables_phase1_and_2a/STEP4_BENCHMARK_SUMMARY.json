@@ -1,13 +1,13 @@
 {
   "input_sha256": {
-    "D:\\汇报展示\\paper9_protected_area_spillover_homogenization\\data_processed\\predicts_sites_env_biodiv.parquet": "77421491c70e4740cdd4fa5377c6c90201bc1211bb4cff0bd17916a85e83ef2b",
-    "D:\\汇报展示\\paper9_protected_area_spillover_homogenization\\data_processed\\predicts_wdpa_distances.parquet": "50c317b2d75eef09f39180926f7624567bb8a46e74d0a94624175618eaabfb7f",
-    "D:\\汇报展示\\paper9_protected_area_spillover_homogenization\\data_processed\\predicts_species_site_sparse.parquet": "708fdc98609c25ad0d6dca896501090ebf1989084a0082825aa7d045636073fc",
-    "D:\\汇报展示\\paper9_protected_area_spillover_homogenization\\data_processed\\splotopen_validation_panel.parquet": "6d05d7c481fdbb62bc3aa38487867a6e54670d487ad6c2b1cc13b45e9038fd44",
-    "E:\\biodiversity_open_cache\\paper9\\modis_ndvi_level\\veg_ndvi_avhrr.mod09ga_p90_5km_s0..0cm_20060101..20060131_v1.0.tif": "1eaf43d876d5892b4eca0bfaacb850d5abb468141a5bd8686bb738c65301ad5e",
-    "E:\\biodiversity_open_cache\\paper9\\modis_ndvi_level\\veg_ndvi_avhrr.mod09ga_p90_5km_s0..0cm_20060401..20060430_v1.0.tif": "36c33aa341e4cb3cee4b4d9593befee98c3d935f280bec4c81150f6034ff043a",
-    "E:\\biodiversity_open_cache\\paper9\\modis_ndvi_level\\veg_ndvi_avhrr.mod09ga_p90_5km_s0..0cm_20060701..20060731_v1.0.tif": "22d79bb6c4703bb5f6d90c73f848421b77064784c33d549e338763d73b7e0266",
-    "E:\\biodiversity_open_cache\\paper9\\modis_ndvi_level\\veg_ndvi_avhrr.mod09ga_p90_5km_s0..0cm_20061001..20061031_v1.0.tif": "1d8f22693bd0457dc0c7ad44d823434a4cf011f071b5309d2c451115b363f0f7"
+    "data_processed/predicts_sites_env_biodiv.parquet": "77421491c70e4740cdd4fa5377c6c90201bc1211bb4cff0bd17916a85e83ef2b",
+    "data_processed/predicts_wdpa_distances.parquet": "50c317b2d75eef09f39180926f7624567bb8a46e74d0a94624175618eaabfb7f",
+    "data_processed/predicts_species_site_sparse.parquet": "708fdc98609c25ad0d6dca896501090ebf1989084a0082825aa7d045636073fc",
+    "data_processed/splotopen_validation_panel.parquet": "6d05d7c481fdbb62bc3aa38487867a6e54670d487ad6c2b1cc13b45e9038fd44",
+    "data_cache/modis_ndvi_level/veg_ndvi_avhrr.mod09ga_p90_5km_s0..0cm_20060101..20060131_v1.0.tif": "1eaf43d876d5892b4eca0bfaacb850d5abb468141a5bd8686bb738c65301ad5e",
+    "data_cache/modis_ndvi_level/veg_ndvi_avhrr.mod09ga_p90_5km_s0..0cm_20060401..20060430_v1.0.tif": "36c33aa341e4cb3cee4b4d9593befee98c3d935f280bec4c81150f6034ff043a",
+    "data_cache/modis_ndvi_level/veg_ndvi_avhrr.mod09ga_p90_5km_s0..0cm_20060701..20060731_v1.0.tif": "22d79bb6c4703bb5f6d90c73f848421b77064784c33d549e338763d73b7e0266",
+    "data_cache/modis_ndvi_level/veg_ndvi_avhrr.mod09ga_p90_5km_s0..0cm_20061001..20061031_v1.0.tif": "1d8f22693bd0457dc0c7ad44d823434a4cf011f071b5309d2c451115b363f0f7"
   },
   "ndvi_source": "https://zenodo.org/records/4305975",
   "ndvi": [
